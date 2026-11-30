@@ -151,7 +151,7 @@ When the queue ends, go back to the first track instead of staying on the last o
 
 ### Previous Button Replays {#previous-button-replays}
 
-If the track has played longer than the seek duration, pressing previous restarts it instead of going to the previous track.
+If the track has played longer than the seek duration, pressing previous restarts it instead of going to the previous track. Swiping always goes to the previous track.
 
 ### Next/Previous Jump Between Chapters {#skip-buttons-chapters}
 

@@ -39,6 +39,7 @@ Pick a source, then choose what to import from its export (history / favourites 
 - YouTube, a takeout export (zip files or the extracted folder), for watch history, favourites (liked videos) and playlists. Watches get matched with your library or YouTube videos and merged into history.
   - Subscriptions too, they become your subscribed channels in Namida (include them when exporting the takeout). `🆕 v8.4.0`
 - Last.fm, a csv export of your scrobbles.
+  - A csv you made yourself works too, with one listen per line as `artist,album,title,date` (date like `05 Oct 2026 12:34`, in UTC).
 - Spotify, a data export (zip or json files), for your extended streaming history and favourites (liked songs).
 - ListenBrainz, a data export (zip or json files), for your listens and favourites (loved tracks).
 - Apple Music, a data export from privacy.apple.com (zip files or the extracted folder), for your play activity and favourites. It sits under More, with ListenBrainz. `🆕 v8.6.0`
@@ -47,6 +48,7 @@ Pick a source, then choose what to import from its export (history / favourites 
 Each import shows a short guide for getting the export file.
 You can limit it to a time range, and choose to add every matched track per entry (instead of just one).
 "Backup history before importing" is on by default, it saves your history (and favourites or playlists if picked) to the backup location first (as a `Namida History Backup` file). Automatic restore skips these files, use Manual restore to bring one back. `🆕 v7.4.0`
+To undo the listens of an import, remove its source first, then restore that backup (restoring alone only adds). [`⚙️ Remove Source from History ↗`](/settings/8-advanced-settings/#remove-source-history)
 :::
 
 ---

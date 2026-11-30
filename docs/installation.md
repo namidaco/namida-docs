@@ -117,7 +117,7 @@ Older betas had separate `_login` builds bundling wpewebkit. They are gone, ever
 | `namida-vX.X.X.linux.tar.gz` | Any distro. This is what the quick install script below uses, or extract and run it yourself. |
 | `namida-vX.X.X.linux.deb` | Debian, Ubuntu, Mint and friends. |
 | `namida-vX.X.X.linux.rpm` | Fedora, RHEL and friends. |
-| `Namida-x86_64-<version>.AppImage` | A single portable file, no installation. Everything is bundled so it runs on any distro, and it can update itself. |
+| `Namida-<arch>-<version>.AppImage` | A single portable file, no installation. Everything is bundled so it runs on any distro, and it can update itself. `aarch64` is the only build for ARM devices, the other files are `x86_64` only. |
 | `Namida-x86_64-<version>.flatpak` | You already use flatpak. Ships its own mpv. |
 
 #### Installing {#linux-install}
@@ -146,8 +146,8 @@ sudo dnf install ./namida.rpm  # Fedora/RHEL, download the .rpm first
 AppImage, make it executable then run it:
 
 ```bash
-chmod +x Namida-x86_64-<version>.AppImage
-./Namida-x86_64-<version>.AppImage
+chmod +x Namida-<arch>-<version>.AppImage
+./Namida-<arch>-<version>.AppImage
 ```
 
 Flatpak:
