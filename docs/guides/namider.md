@@ -16,6 +16,14 @@ Link a very short video to a track, it loops while the track plays (basically an
 
 Animated artworks work too, embed an animated gif or webp image as the artwork in the track tags and it animates wherever the artwork is shown (many of them on screen at once might affect performance & battery). [`🎉 Tag Editor feature ↗`](/features/tag-editor/)
 
+### Play your library like a DJ {#dj-mix}
+
+Let Namida pick what plays next and blend it in on the beat.
+
+1. Turn on Crossfade and set its Style to Beat matching. [`⚙️ Configure Crossfade ↗`](/settings/3-playback-settings/#crossfade)
+2. Run `ANALYZE_RHYTHM` and let it finish, so that shuffle knows the tempo and key of your tracks. [`⚙️ Analyze Rhythm Flag ↗`](/settings/8-advanced-settings/#flags)
+3. Turn on shuffle in the queue and play. [`🎉 Smart & Beat Matching ↗`](/features/playback/#beat-matching)
+
 ### I deleted some music files by mistake {#recover-deleted}
 
 If they were downloaded with Namida, or have a YouTube link in their comment tag, it's easy:

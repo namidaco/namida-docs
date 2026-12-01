@@ -73,10 +73,22 @@ Crossfade's Style option changes how automatic crossfades happen:
 
 [Skip Silence](/settings/3-playback-settings/#skip-silence) is not part of these styles, it skips silent parts anywhere in a track, with or without crossfade.
 
+::: callout info
+Beat matching works like Smart when:
+
+- One of the tracks has no steady beat, or their tempos are too far apart.
+- One of the tracks plays with a video.
+- Skip Silence is on.
+
+A [listening party](/features/party/#player) always uses the Default style.
+:::
+
 Upcoming tracks are analyzed in the background (BPM and key tags are used when present).
 To analyze the whole library at once, or write the analyzed BPM into tracks missing it, use the `ANALYZE_RHYTHM` flag in [Advanced settings](/settings/8-advanced-settings/#flags). [`⚙️ Configure Crossfade ↗`](/settings/3-playback-settings/#crossfade)
 
 Track info shows the analyzed BPM and key of tracks whose tags have none. The analyzed BPM follows the usual tempo of the track's genre, like 172 instead of 86 for drum & bass. `🆕 v8.4.0`
+
+See [`📒 DJ Guide ↗`](/guides/namider/#dj-mix) for the steps to play your library with beat matching.
 
 ### Sound Control {#sound-control}
 
