@@ -278,6 +278,7 @@ Shows the dislike count on videos using [Return YouTube Dislike](https://returny
 
 Sign in to your account to get personalized related videos and mixes, and to interact with videos. It can also improve download speed and fix some playback issues.
 Brand accounts under the same Google account can each be signed in separately. [`⚙️ Configure Accounts ↗`](/settings/5-youtube-settings/#accounts)
+While signing in, pick which profile to use (your channel or a brand account). An expired account shows a Sign in button to sign it in again. `🆕 v8.8.0`
 
 Likes, your playlists, subscriptions and notifications are free once signed in, some other account features need a membership. [`📄 Membership ↗`](/membership/#benefits)
 

@@ -9,7 +9,7 @@ Controls how Namida finds and reads your music files. The library is folder base
 
 ### Add Folder {#add-folder}
 
-Add a local folder, or a media server (Subsonic / Jellyfin / WebDAV / SMB) to index it like a normal folder, see [Media Servers](/features/media-servers/).
+Add a local folder, or a media server (Subsonic / Jellyfin / Plex / WebDAV / SMB) to index it like a normal folder, see [Media Servers](/features/media-servers/).
 FTP & SFTP servers work too, and on Android, Storage Access Framework adds folders from other apps (RSAF, Google Drive, Nextcloud, file managers, etc). `🆕 v8.2.0`
 
 ### Refresh Library & Re-index {#refresh-reindex}

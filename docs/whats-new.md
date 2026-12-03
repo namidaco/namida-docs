@@ -11,6 +11,33 @@ What each version added or changed, linked to where these docs explain it. Newes
 **Looking for every change?** This page only follows the docs. The full changelog of each version (fixes and improvements included) is on GitHub. [`📜 Stable Releases ↗`](https://github.com/namidaco/namida/releases) [`🧪 Beta Releases ↗`](https://github.com/namidaco/namida-snapshots/releases)
 :::
 
+## 🏷️ v8.8.0 {#v8-8-0}
+
+<!-- generated -->
+`🔄 10 updated sections`
+
+**🎉 Features**
+
+- [Library & Indexing](/features/library-indexing/): 🔄 [Missing Tracks](/features/library-indexing/#missing-tracks)
+- [Playback](/features/playback/): 🔄 [Sound Control](/features/playback/#sound-control)
+- [Playlists & History](/features/playlists-history/): 🔄 [History](/features/playlists-history/#history)
+- [Tag Editor](/features/tag-editor/): 🔄 [Single Track Editing](/features/tag-editor/#single)
+- [YouTube](/features/youtube/): 🔄 [Accounts](/features/youtube/#accounts)
+- [Media Servers](/features/media-servers/): 🔄 [Supported Servers](/features/media-servers/#supported)
+- [Shortcuts](/features/shortcuts/): 🔄 [Navigation](/features/shortcuts/#navigation)
+
+**📄 Pages**
+
+- [Library](/pages/library/): 🔄 [Albums](/pages/library/#albums)
+- [Other Pages](/pages/other/): 🔄 [Your Year](/pages/other/#your-year)
+
+**⚙️ Settings**
+
+- [Extras](/settings/6-extras-settings/): 🔄 [Flags](/settings/6-extras-settings/#flags)
+<!-- /generated -->
+
+---
+
 ## 🏷️ v8.6.7 {#v8-6-7}
 
 <!-- generated -->

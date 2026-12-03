@@ -12,7 +12,7 @@ The sizes come from the `arm64-v8a` APK of v8.5.0 beta, which is 55.5 MB.
 
 | Part | Size | What it's for |
 | --- | ---: | --- |
-| FFmpeg | 13.2 MB | Merges YouTube video and audio, removes sponsor segments, splits chapters, converts files, makes video thumbnails and compresses images. It also reads the tags that TagLib can't, and decodes audio for the [waveform seekbar](/features/playback/#waveform), tempo and key detection and the lossless check. |
+| FFmpeg | 13.2 MB | Merges YouTube video and audio, removes sponsor segments, splits chapters, converts files, makes video thumbnails and compresses images. It also reads the tags that TagLib can't, and decodes audio for the [waveform seekbar](/features/playback/#waveform), tempo and key detection and the lossless check. Formats the player can't open play through it too (DSD, AIFF, TTA, Musepack, etc). |
 | Namida's code | 12.3 MB | Every feature and screen of Namida, with its 30 languages. This includes the libraries it's built with (YouTube, media servers, network shares, sync, backups, etc). |
 | Flutter engine | 5.2 MB | Runs Namida's code and draws the whole interface. |
 | Images | 4.4 MB | The ~17 [app icon](/settings/4-customization-settings/#app-icon) styles (the launcher icons and their previews in the app), the jellyfish mascot art (1.6 MB) and other images. |

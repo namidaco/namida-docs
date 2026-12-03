@@ -17,6 +17,8 @@ Add BPM and Key fields from the pencil icon (Tag Fields). BPM has ×2 and ÷2 bu
 
 Add the Explicit field from Tag Fields too, then pick Explicit or Clean from the menu on its right. Explicit tracks show a small badge in track lists, and can be skipped in playback. `🆕 v8.6.5` [`⚙️ Configure Skip Explicit Tracks ↗`](/settings/3-playback-settings/#skip-explicit)
 
+Add the Disc Subtitle field from Tag Fields to name a disc, the album page shows it above that disc's tracks. `🆕 v8.8.0` [`📄 Albums ↗`](/pages/library/#albums)
+
 ### Multiple Tracks Editing {#multiple}
 
 Select multiple tracks and edit them at once (unchanged fields remain untouched). Useful for fixing a whole album or artist.

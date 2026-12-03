@@ -55,7 +55,7 @@
             ]
           }
         },
-        { "shot": "settings_add_folder", "href": "/features/media-servers/", "title": "Cloud & Servers", "text": "Play from Jellyfin, Subsonic, a NAS or the cloud, and keep tracks for offline." },
+        { "shot": "settings_add_folder", "href": "/features/media-servers/", "title": "Cloud & Servers", "text": "Play from Jellyfin, Subsonic, Plex, a NAS or the cloud, and keep tracks for offline." },
         {
           "title": "Sorting", "level": "medium", "href": "/features/library-indexing/#sorting", "text": "Sort by anything, in any order, and save it for later.",
           "tiles": [

@@ -43,6 +43,7 @@ Your albums as a list or grid. [`⚙️ Configure Album Tiles ↗`](/settings/4-
 What counts as one album is controlled by [`⚙️ Configure Album Identifiers ↗`](/settings/2-indexer-settings/#album-identifiers).
 
 An album shows the year of its oldest track.
+An album page splits its tracks by disc and shows each disc's name (from the Disc Subtitle tag). Classical works (titles like `Work: I. Movement`) are grouped under the work name. `🔄 v8.8.0`
 
 Tap the albums count chip at the top left to show or hide singles, EPs and albums. The release type tag decides which is which (without it, one track albums count as singles). `🆕 v8.2.0`
 

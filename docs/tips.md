@@ -122,7 +122,7 @@ For many videos (a selection or a playlist's menu): Play All (also in reverse or
 - In an album, artist, playlist or folder dialog, the options button beside Play All or Shuffle opens the same options. `🆕 v7.8.0`
 - Tap the resume button in media subpages to resume from the last played track, and long press it to jump to that track.
 - In the Home page, tap a Recent Queues card that was played from a playlist or folder to open that playlist or folder, or long press it to open its dialog. [`📄 Home Page ↗`](/pages/library/#home)
-- With a network image source enabled, open an album or artist dialog and press the edit icon at the top right to change its display image. Playlist artworks can always be edited.
+- Open an album, artist or playlist dialog and press the edit icon at the top right to change its display image.
   - This only changes the display image, the audio files and their tags are untouched.
 - Open the dialog of an album, artist, playlist or folder and press Stats to see listen stats for just those tracks.
 - The current queue, the stats page, smart playlists and the listening party can be library tabs of their own. [`📄 Queue Tab ↗`](/pages/library/#current-queue) [`📄 Stats Tab ↗`](/pages/library/#stats)

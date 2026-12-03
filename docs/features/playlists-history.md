@@ -72,7 +72,8 @@ Open a track's listens dialog to see every single listen. Tap a listen to jump t
 After jumping, arrows at the bottom move between that track's other listens. `🆕 v8.2.0`
 Press the calendar icon in the listens dialog to see them on a calendar (listens per day and per month), tap a day to jump to it in history.
 
-Search the history with the icon at the end of the years row, only the listens of matching tracks are shown. `🆕 v8.2.0`
+Search the history with the search icon in the years row, only the listens of matching tracks are shown. `🆕 v8.2.0`
+Press the group icon at the end of the years row to show repeated listens as one item with their count, either listens of the same track in a row (Successive) or all its listens in a day (Daily). `🆕 v8.8.0` [`⚙️ Configure Grouping ↗`](/settings/6-extras-settings/#flags)
 
 [`📄 History Tips ↗`](/tips/#history-tips)
 

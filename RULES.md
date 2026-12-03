@@ -17,7 +17,7 @@ Rules for writing and editing these docs. They apply to humans and AI assistants
 - Say a caveat (like a flag requirement) once on the feature page, other pages only mention it shortly.
 - No em dash or en dash (—, –), use a comma instead.
 - Put a side note in parentheses instead of chaining commas: `sometimes blocks them (the dialog says the app was blocked)`. Two main clauses joined by a comma are fine as is.
-- No goofy or too good to be true verbs, like fixes that "reach" or "land" in beta.
+- No goofy or too good to be true verbs and idioms, like fixes that "reach" or "land" in beta, or "back to back" listens (write "in a row").
 - Never write "right away". Use "directly" when it skips a step, "instantly" or "immediately" for timing, or drop it.
 - No vague pronouns, "It" must clearly point to something (`The tour below plays automatically`).
 - Say the action first, then what it does: `tap the title area to open it`, not `open it by tapping the title area`. A line that starts with the goal is fine (`To add one, long press a line and press Add`), since readers scan for the goal. A location with several levels goes from outer to inner, in the order the reader gets there: `Go to the User Data folder, edit namida_settings.json and add "mixedQueue": true`, not `add "mixedQueue": true to namida_settings.json in the User Data folder`.

@@ -27,7 +27,7 @@ Android, iOS, macOS and Linux:
 All platforms:
 
 - `WEBHOOK`, posts playback events (track changed / play / pause / favourite) to a URL of your choice. [`🎉 Webhook ↗`](/features/automation/#broadcasts)
-- `SERVER_PLAYBACK_REPORTS`, tells Subsonic and Jellyfin servers what you play, on by default. [`🎉 Playback Reports ↗`](/features/media-servers/#playback-reports)
+- `SERVER_PLAYBACK_REPORTS`, tells Subsonic, Jellyfin and Plex servers what you play, on by default. [`🎉 Playback Reports ↗`](/features/media-servers/#playback-reports)
 
 ### Enable Bottom Navigation Bar {#bottom-nav-bar}
 
@@ -134,7 +134,9 @@ Press the trash icon beside a location to delete lyrics there when you delete a 
 
 ### Image Source {#image-source}
 
-Where album and artist images come from, with separate lists for albums and artists.
+Where album and artist images come from, with separate lists for albums and artists (Local / Cache / last.fm).
+
+Cache shows images already saved on the device (ones you changed and ones from last.fm) without fetching anything. It turns on automatically when you change an album or artist image.
 
 ### Immersive Mode {#immersive-mode}
 
@@ -197,6 +199,7 @@ Misc:
 
 - `VISUAL_TO_AUDIO_DELAY`, delays lyrics and subtitles to make up for audio delay (like bluetooth headphones). The [lyrics editor](/features/lyrics-editor/#latency) takes it into account too.
 - `RESUME_UI`, the resume button and the highlight on the last played item in pages like albums, playlists and queues. On by default, turn it off to hide both and stop tracking where you left off. `🆕 v7.4.0`
+- `GROUP_HISTORY_LISTENS`, shows repeated listens as one item in history pages (None / Successive / Daily). Also switchable from the group icon in the years row. `🆕 v8.8.0` [`🎉 History ↗`](/features/playlists-history/#history)
 - `RECENT_SEARCHES`, saves your searches and shows them in the search page.
 - `PREFERRED_SEARCH_TAB`, the tab search opens on.
 - `YT_STYLE_PLAYER_BUTTON_SWITCHER`, shows a button to switch between the local style and YouTube style player.

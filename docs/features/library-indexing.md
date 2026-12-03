@@ -42,6 +42,7 @@ A video named like an audio file in the same folder (like `Song (Official Video)
 
 If you moved or renamed files outside Namida, the missing tracks page helps you relink them without losing stats and listens. [`⚙️ Configure Missing Tracks ↗`](/settings/2-indexer-settings/#missing-tracks)
 Each missing track gets a suggested file (moved, renamed, another extension, small typos and plurals), and the button beside it picks another suggestion or a file. The track menu's Update uses the same suggestions. `🔄 v8.6.0` [`📒 Missing Tracks Guide ↗`](/guides/medium/#missing-paths)
+Check "Prevent duplicates in playlists" before updating to keep one entry when a playlist already has the new file. `🆕 v8.8.0`
 The search button there filters the list by path. `🆕 v8.5.0`
 Whole directories can be updated at once with [`⚙️ Open Update Directory Path ↗`](/settings/8-advanced-settings/#update-directory-path).
 
@@ -71,7 +72,7 @@ So Namida can keep file dates:
 - **Analyzed BPM** written into files follows it too.
 - **YouTube downloads**, "Set the file's last modified date as the video upload date" dates files by the video, so old videos don't flood Recently Added. [`🎉 Downloads ↗`](/features/youtube/#downloads)
 
-Files copied with a tool that doesn't keep dates look newly added too.
+Files copied with a tool that doesn't keep dates look newly added too. A rewritten file keeps its Date Added, and so does a moved file once you update its path.
 
 ::: callout info
 Edited a file in another app that kept its dates? Refresh might miss it, re-index the track from its menu -> Advanced.

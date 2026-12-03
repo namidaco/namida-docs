@@ -42,14 +42,15 @@ Some charts need listen time data that Namida only started recording in v7.0.0, 
 
 `🆕 v7.0.0`
 
-A wrap up of one year of listening (for local and YouTube separately).
+A wrap up of one year of listening (for local and YouTube separately, switchable inside the page).
 Open it from the Stats page, or from the banner that shows up on the Home page during December and January.
 
 It covers your top tracks and artists, listening clock, longest streak, busiest day, discoveries, oldest favourite, longest session, repeat rate, completed albums, rediscoveries, and a comparison with the year before. The "Year in N Songs" section picks one track for each month.
 
 Swipe through the pages and share the one you like as an image, or press the share icon in the app bar to export every page at once.
+Peel the ticket stub on the first page (or press the play icon on any page) to start a slideshow, with short clips of the year's top tracks playing. `🆕 v8.8.0`
 
-Top tracks and discoveries have the same menu to play or save them as a playlist. `🆕 v8.2.0`
+Top tracks, discoveries and the Year in N Songs have the same menu to play or save them as a playlist. `🆕 v8.2.0`
 
 ### Sync Manager {#sync-manager}
 

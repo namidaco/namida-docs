@@ -11,6 +11,7 @@ Multi library support, your library can mix local files with content from your s
 
 - Subsonic (including Navidrome and compatible servers)
 - Jellyfin
+- Plex `🆕 v8.8.0`
 - WebDAV
 - SMB (network shares)
 - FTP & SFTP `🆕 v8.2.0`
@@ -19,6 +20,7 @@ Multi library support, your library can mix local files with content from your s
 ### How It Works {#how}
 
 A server is added as a library folder in the indexer. Enter the server address and credentials, pick a library or share (if the server supports it), and Namida indexes it like any other folder. Tracks appear next to your local ones in every tab. [`⚙️ Configure Folders ↗`](/settings/2-indexer-settings/#folders-to-scan)
+For Plex, enter the server address, press Sign in and approve it in the browser.
 Storage Access Framework folders are picked from the system file picker instead. Folders without a file path (like USB drives) become one too when added.
 
 Server videos are indexed only with [Include Videos](/settings/2-indexer-settings/#include-videos) on, and a video named like a track in the same server folder plays as its video. `🆕 v8.6.5` [`🎉 Videos ↗`](/features/library-indexing/#videos)
@@ -31,13 +33,13 @@ Server tracks keep their folder structure in the Folders tab. `🆕 v8.2.0`
 FTP servers download parts of each file temporarily for indexing. Use a stable connection (preferably Wi-Fi to avoid high data usage).
 :::
 
-Lyrics stored on Jellyfin and Subsonic servers show as the track's embedded lyrics (Subsonic needs a server supporting OpenSubsonic lyrics, like Navidrome). `🆕 v8.4.0`
+Lyrics stored on Jellyfin, Subsonic and Plex servers show as the track's embedded lyrics (Subsonic needs a server supporting OpenSubsonic lyrics, like Navidrome). `🆕 v8.4.0`
 
 ### Playback Reports {#playback-reports}
 
 `🆕 v8.2.0`
 
-Subsonic and Jellyfin servers see what you're playing and count your plays. Listens made offline are sent to Subsonic servers once you're back online. On by default, turn it off with the `SERVER_PLAYBACK_REPORTS` flag. [`⚙️ Integrations Flags ↗`](/settings/6-extras-settings/#integrations)
+Subsonic and Jellyfin servers see what you're playing and count your plays. Plex servers only count your plays. Listens made offline are sent to Subsonic and Plex servers once you're back online. On by default, turn it off with the `SERVER_PLAYBACK_REPORTS` flag. [`⚙️ Integrations Flags ↗`](/settings/6-extras-settings/#integrations)
 
 ### Server Playlists {#playlists}
 

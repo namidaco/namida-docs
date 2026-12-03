@@ -66,7 +66,9 @@ Setting a rating writes it to the file tags of the current track.
 | `Ctrl` + `Alt` + `L` | Mini lyrics window `🆕 v7.0.0` |
 | `F11` | Fullscreen |
 | `Esc` | Go back, or leave the mini lyrics window |
+| `Alt` + `←` / `→` | Go back / forward `🆕 v8.8.0` |
 
+The mouse back / forward buttons and the browser back / forward keys work too. Forward reopens only library pages you went back from (like an album or a playlist), not dialogs, folders or full pages like lyrics fullscreen.
 After pressing `Tab`, the arrow keys move between items instead, and `Esc` leaves them. `🆕 v8.4.0`
 The mini lyrics window is a small window with the current lyrics line, see [`🎉 System Integration ↗`](/features/system-integration/#mini-lyrics).
 In the fullscreen artwork viewer, `←` / `→` switch between images. `🆕 v8.2.0`

@@ -102,6 +102,7 @@ From top to bottom:
   - **Global**, applies to everything you play.
   - **Item**, applies to the current track or video only, anything you don't change there follows Global (a small icon shows when it has its own settings). Press reset to fall back to global, or turn on "Force use Global Config" to ignore per item settings.
   - Press the save icon on a tab to save its settings as a preset, tap a preset to apply it to the open tab, or long press it for more options (save over / rename / delete). `🆕 v8.2.0` The Default chip restores original values (Global means app default, Item means back to following global). `🆕 v8.6.0`
+  - Long press (or right click) the audio effects icon in the player to apply or save a preset without opening Sound Control (Global / Item). `🆕 v8.8.0`
 - **Mono audio**, both sides play the same sound. `🆕 v7.8.0`
 - [Sound effects](#sound-effects). `🆕 v8.2.0`
 
