@@ -37,6 +37,34 @@ They are where a section's data comes from, tap the selected section again to sw
 The two are separate, a playlist made in Namida doesn't show in your account and the other way around.
 "Import playlist" copies an account playlist into Namida. [`🎉 Namida & Account ↗`](/features/youtube/#namida-account)
 
+### Why can't local tracks and YouTube videos play in the same queue? {#local-youtube-queue}
+
+The local library and YouTube are two separate sections, and only one queue plays at a time. Playing or adding one kind while the other is playing replaces the queue (turn on the `ASK_BEFORE_REPLACING_QUEUE` [flag](/settings/6-extras-settings/#flags) to get asked first).
+
+They are kept apart because each kind works differently:
+
+- Each has its own player and its own menu of actions. The YouTube player shows video info, comments and related videos (turn off [Youtube-style Miniplayer](/settings/5-youtube-settings/#miniplayer) to use the local style player for videos too).
+- YouTube needs a network connection and its durations aren't always known before playing, while local tracks play from your device.
+- Each has its own history, stats and playlists.
+
+What the split gives you:
+
+- Every action works on every item in a list (selecting, adding to playlists, editing tags, etc). In a mixed queue, some would be disabled or work for only part of the items, which gets confusing.
+- One card style per list. A mixed queue would show two styles in one list, or videos made to look like tracks (which is confusing too).
+
+What you miss:
+
+- Adding a video after a track, or a track after a video.
+- Playlists with both kinds (library playlists hold tracks, Namida YouTube playlists hold videos). [`🎉 YouTube Playlists ↗`](/features/youtube/#playlists)
+
+To bring a video into your library, simply download it with "Add audio to local library" on, the file becomes a normal track that joins any queue or playlist. [`🎉 Downloads ↗`](/features/youtube/#downloads)
+
+Listening parties are the exception, a party queue holds both kinds. [`🎉 Party Queue ↗`](/features/party/#queue)
+
+::: callout warning
+A mixed queue can still be turned on, but it's not recommended (it's buggy, and many actions work for only part of the queue). Go to the [User Data](/storage-paths/#user-data) folder, edit `namida_settings.json` and add `"mixedQueue": true` (with Namida closed).
+:::
+
 ### Sync devices can't find or connect {#sync-troubleshooting}
 
 1. Make sure both devices run the same Namida version and are on the same network. Guest networks and some routers keep devices apart, and a VPN can get in the way too.
