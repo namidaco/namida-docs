@@ -70,6 +70,18 @@ Removing missing tracks from history, playlists and queues all at once goes agai
 
 Playing a missing track opens a dialog to update its path, and skips to the next track after a few seconds. To clean one up, remove it from the playlists and queues you find it in, and its listens from history one by one.
 
+### Lyrics Translation {#lyrics-translation}
+
+Translations written in the lyrics file show under each line, and you can add your own in the lyrics editor. [`🎉 Translations ↗`](/features/playback/#lyrics-translations) [`🎉 Lyrics Editor ↗`](/features/lyrics-editor/)
+
+Translating lyrics automatically isn't planned because:
+
+- Streaming apps pay for lyrics deals to get their translations. There is no free source of translations that Namida is allowed to use.
+- Free online translators (like Google Translate) don't allow apps to use them for free. The unofficial ways break often and send your lyrics to their servers.
+- The only good offline engine (the one Firefox uses) needs a 20 to 55 MB download for each language direction, and two of them when neither language is English (about 90 MB for Japanese to Spanish).
+- The engine also needs its own build for every platform, which makes the app bigger, and it uses a lot of memory while translating.
+- Machine translation of lyrics is often wrong (slang, wordplay, metaphors).
+
 ### Marquee Effect {#marquee}
 
 Scrolling text is distracting and doesn't look so good. Long texts get faded out instead.
