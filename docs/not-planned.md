@@ -28,7 +28,7 @@ Get Namida from GitHub instead, or use Obtainium to keep it updated. [`📒 Inst
 
 ### Spotify {#spotify}
 
-Not planned. Importing your Spotify history and favourites (liked songs) is supported, but that's all.
+Not planned. Importing your Spotify history and favourites (liked songs) is supported, but that's all. [`⚙️ Configure Imports ↗`](/settings/7-backup-restore-settings/#import-data)
 
 Spotify is notorious for blocking unofficial clients. Even if Namida added support, a DMCA takedown would end it quickly. We are barely keeping YouTube support alive as is.
 
@@ -39,6 +39,9 @@ Alternatives: [spotiflac](https://github.com/spotbye/SpotiFLAC) or [other tools 
 ### Other Streaming Services {#streaming-services}
 
 Same story as Spotify. The only focus is local + YouTube, keeping them both polished is already a lot of work.
+
+Importing your history and favourites from [other services](/settings/7-backup-restore-settings/#import-data) is supported too.
+Playlists from any service can be moved to YouTube Music, same as Spotify. [`📒 Import Guide ↗`](/guides/beginner/#import-data)
 
 ### LastFm Scrobbling {#lastfm}
 
