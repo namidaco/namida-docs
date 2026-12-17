@@ -22,11 +22,8 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  # Single deploy job since we're just deploying
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  # -- split so a re-run doesnt upload twice, deploy-pages fails on 2 artifacts
+  build:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -51,6 +48,14 @@ jobs:
         with:
           # Upload the built site only
           path: 'site'
+
+  deploy:
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
