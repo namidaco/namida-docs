@@ -35,8 +35,8 @@
     }
   },
   "versions": {
-    "current": "v8.8.0",
-    "all": [{ "id": "v8.8.0", "dir": "docs", "label": "v8.8.0" }]
+    "current": "v8.9.0",
+    "all": [{ "id": "v8.9.0", "dir": "docs", "label": "v8.9.0" }]
   },
   "theme": {
     "name": "summer",

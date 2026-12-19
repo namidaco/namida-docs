@@ -64,15 +64,19 @@ The same suggestions show up while building [`🎉 Smart Playlists ↗`](/featur
 Language suggests every language, the ones written in the script of the lyrics or title first. `🆕 v8.2.0`
 Release Type also suggests the standard types (album / single / EP / broadcast / other).
 
+When editing a single track, title, artist and album also suggest the parts of the filename, and album suggests the folder name too. These suggestions show first when you tap the field. `🆕 v8.9.0`
+
 ### Keep File Dates {#keep-file-dates}
 
-Saving tags normally changes a file's date to today. "Keep file dates" (on by default) keeps the original date instead, so edited tracks don't jump to the top of Recently Added or move in date sorts. Toggle it with the icon at the top right of the tag editor. It also applies to rating, moods and tags from the track menu and to the analyzed BPM. [`🎉 File Dates ↗`](/features/library-indexing/#file-dates)
+Saving tags normally changes a file's date to today. "Keep file dates" (on by default) keeps the original date instead, so edited tracks don't move in date sorts. Toggle it with the icon at the top right of the tag editor. It also applies to rating, moods and tags from the track menu and to the analyzed BPM. [`🎉 File Dates ↗`](/features/library-indexing/#file-dates)
 
 Turn "Keep file dates" off when the same files are synced to other devices (Syncthing, etc) or used by other players, since they often notice an edit only when the file date changes.
 
 ### Auto Extract from Filename {#auto-extract}
 
 Fill tags automatically from the filename pattern, handy for files with empty tags.
+If you already filled the title or the artist, Auto Extract keeps it and fills the other one from the rest of the filename.
+To fix a wrong guess, pick another part from the field [suggestions](#suggestions), or select it from the file path under the fields. `🔄 v8.9.0`
 
 ::: callout info
 Editing files requires storage access on Android.

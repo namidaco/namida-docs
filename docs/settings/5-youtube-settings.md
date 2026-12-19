@@ -60,8 +60,9 @@ Show the dislike count on videos, using data from [returnyoutubedislike.com](htt
 - Downloads Metadata tags, how tags are filled by default:
   - Off, channel name as artist, video title as title.
   - On, the video title is split into "Artist - Title" (artist falls back to the channel name), the channel becomes the album, and genre is set to "Nightcore" when the title contains it.
+    - Auto generated music uploads ("- Topic" channels) take the title, artists, album and release date from their description. `🆕 v8.9.0`
 - Default Download Location.
-- Download notifications `💻 iOS+Windows+Linux+macOS only`.
+- Download notifications: Show All, Show Failed only or Disable All.
 
 Other download options live in the download sheet itself (like Split by Chapters and removing sponsor segments), while parallel downloads and threads per download are set in the Downloads page. [`🎉 Downloads feature ↗`](/features/youtube/#downloads)
 

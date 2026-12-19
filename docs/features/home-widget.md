@@ -24,7 +24,8 @@ Opening it from inside Namida applies your changes to every widget you already p
 #### Appearance {#appearance}
 
 - Theme (System / Light / Dark).
-- Colors from artwork, the widget follows the current track colors.
+- Colors (Artwork / Wallpaper / None). Artwork follows the current track colors.
+  - Wallpaper follows your device wallpaper colors (Android 12+). `🆕 v8.9.0` [`⚙️ Pick Colors from Device Wallpaper ↗`](/settings/1-theme-settings/#wallpaper-colors)
 - Background (Solid / Gradient / Blurred art).
 - Artwork effect (None / Glow / Shadow).
 - Background opacity, corner radius and artwork rounding.

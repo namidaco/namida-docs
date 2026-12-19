@@ -16,6 +16,9 @@ The everyday side of this is in [`🎉 System Integration ↗`](/features/system
 - Read the ids from the file tags (MusicBrainz, ISRC, AcoustID, etc) in the media session, under keys like `org.musicbrainz.MUSICBRAINZ_TRACKID`, so scrobblers can match the exact recording (Pano Scrobbler uses them for ListenBrainz). `💻 Android only` `🆕 v8.2.0`
 - Favourite or unfavourite the current track through the media session rating, which also shows whether it's a favourite. Pano Scrobbler's heart button uses this when its "favorite it on the media player" option is on, so one tap loves the track on Last.fm / ListenBrainz and in Namida. `💻 Android only` `🆕 v8.6.5`
 - Get every track change, play and pause with the full track info (file path, queue position, MusicBrainz ids), through broadcasts or a webhook. `🆕 v8.2.0` [See below](#broadcasts)
+- Refresh the library after changing files outside Namida (a sync app, a file manager, etc). New files get added and changed files are read again (m3u playlists too). No track gets removed. `💻 Android only` `🆕 v8.9.0` [See below](#cheat-sheet)
+
+Apart from the ways above, other apps can only tell Namida about changes made outside it (like new files). Other commands (like changing settings) are not planned.
 
 ::: callout tip
 The ids might need a [re-index](/settings/2-indexer-settings/#refresh-reindex) if you were on an older version.
@@ -110,6 +113,16 @@ Reading the current track works through the same apps' media session or notifica
 | `com.msob7y.namida.playstatechanged` | Play and pause |
 
 In Tasker, use the "Intent Received" event with one of these actions, the extras arrive as variables (`%title`, `%artist`, `%path`, etc). All fields are in the [event format](#event-format).
+
+**Android, refreshing the library** `🆕 v8.9.0`
+
+Send a broadcast with the action `com.msob7y.namida.REFRESH_LIBRARY` (in Tasker: "Send Intent" with the target set to Broadcast Receiver). With `adb`:
+
+```sh
+adb shell am broadcast -a com.msob7y.namida.REFRESH_LIBRARY
+```
+
+It works while Namida is running. For changes made while Namida is closed, turn on [Refresh on Startup](/settings/2-indexer-settings/#refresh-on-startup).
 
 **Windows**
 

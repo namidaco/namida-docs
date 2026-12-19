@@ -22,11 +22,12 @@ The choice is remembered, once subtitles are on they stay on for the next videos
 
 ### Where They Come From {#sources}
 
-Three places, all listed together in the same menu:
+Four places, all listed together in the same menu:
 
 - **YouTube captions**, every caption track the video offers (including the auto generated ones).
 - **Subtitle files** sitting next to your video, with the same filename. `.srt`, `.vtt`, `.ass`, `.ssa`, `.sbv`, `.lrc`, `.xml` & `.ttml` are supported.
 - **Subtitles inside the video file itself**, the ones embedded in the video.
+- **Lyrics**, the synced lyrics of what is playing, shown like the lyrics line. `🆕 v8.9.0`
 
 For local music, Namida also looks next to the video linked to the track, not only next to the track file. [`🎉 Video Integration ↗`](/features/playback/#video)
 
@@ -41,7 +42,7 @@ Interstellar (2014).srt
 
 Namida picks a subtitle for you when it can. It follows your app language first, then English.
 
-Picking a language yourself moves it to the top of that list for the next videos.
+Picking a language yourself (or Lyrics) moves it to the top of that list for the next videos.
 A normal track always wins over an auto generated one in the same language.
 
 ### Styling {#styling}

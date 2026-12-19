@@ -15,6 +15,7 @@ Press the sort button to change the sort, or the arrow beside it to reverse the 
 
 Your personalized start page: mixes generated from your history, recent listens, top recents, recently added, top recent albums & artists, and Lost Memories (tracks you listened to around this time years ago). Sections can be toggled and reordered.
 Pinned playlists and smart playlists get a section of their own too. `🆕 v8.2.0`
+More album sections: Recently Added Albums, and Forgotten Albums (albums you played a lot but haven't heard in a while). `🆕 v8.9.0`
 
 Top Recents and Lost Memories have chips to pick how many days back or which year they show.
 
@@ -43,7 +44,7 @@ Your albums as a list or grid. [`⚙️ Configure Album Tiles ↗`](/settings/4-
 What counts as one album is controlled by [`⚙️ Configure Album Identifiers ↗`](/settings/2-indexer-settings/#album-identifiers).
 
 An album shows the year of its oldest track.
-An album page splits its tracks by disc and shows each disc's name (from the Disc Subtitle tag). Classical works (titles like `Work: I. Movement`) are grouped under the work name. `🔄 v8.8.0`
+An album page splits its tracks by disc and shows each disc's name (from the Disc Subtitle tag). A disc whose tracks have different Disc Subtitles gets a header for each one (like mono and stereo versions on one disc). Classical works (titles like `Work: I. Movement`) are grouped under the work name. `🔄 v8.8.0`
 
 Tap the albums count chip at the top left to show or hide singles, EPs and albums. The release type tag decides which is which (without it, one track albums count as singles). `🆕 v8.2.0`
 

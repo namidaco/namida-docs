@@ -185,7 +185,7 @@ For many videos (a selection or a playlist's menu): Play All (also in reverse or
   - Available for tracks, and now albums, artists, genres and playlists too. `🆕 v7.8.0`
   - Press the arrow beside a sorter to reverse only that one. `🆕 v8.2.0`
 - Sort by Random (Daily) for a random order that stays the same all day, and changes the next day. `🆕 v7.8.0`
-- The tag editor keeps file dates by default, so edited tracks don't jump to the top of Recently Added. [`🎉 File Dates ↗`](/features/library-indexing/#file-dates)
+- The tag editor keeps file dates by default, so edited tracks don't move in date sorts. [`🎉 File Dates ↗`](/features/library-indexing/#file-dates)
 - Moved your files? The [Missing Tracks](/settings/2-indexer-settings/#missing-tracks) page relinks them without losing stats.
 
 ### Folders {#folders-tips}

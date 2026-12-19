@@ -103,11 +103,12 @@ While seeking, the bubble shows the chapter you'll land in.
 Download any video or audio, with full control over the result: [`⚙️ Configure Downloads ↗`](/settings/5-youtube-settings/#downloads)
 
 - Metadata tags are written to the file, with optional auto title/artist/album extraction from the video title. You can edit every tag before downloading.
+  - Auto generated music uploads ("- Topic" channels) take the title, artists, album and release date from their description. `🆕 v8.9.0`
 - Output filename builder, similar to yt-dlp format, see [all formats](#filename-formats) below.
 - Both work for single downloads and batch playlist downloads, where playlist formats number the files for you.
 - Default download folder, changeable per download.
   - Pick a subfolder right in the download sheet, next to the output type. `🆕 v8.4.0`
-- Download notifications `💻 iOS+Windows+Linux+macOS only`.
+- Download notifications: one summary once all downloads finish. On Android, one silent notification shows the progress of all downloads, and only failed downloads alert. `🔄 v8.9.0`
 - The download button in the [miniplayer](#miniplayer) shows the progress while downloading, tap it to pause or resume.
 - Downloads that fail because there is no connection resume on their own once it is back, thumbnails retry the same way. `🆕 v7.0.0`
 - Parallel downloads, up to 10 videos at a time (4 by default). Set it with the flash icon in the [`📄 Downloads page ↗`](/pages/youtube/#downloads). `🆕 v7.1.0`
@@ -118,7 +119,7 @@ Download any video or audio, with full control over the result: [`⚙️ Configu
 - Playlist downloads can be added to a library playlist, see [below](#playlist-downloads). `🆕 v7.4.0`
 - Set the file's last modified date as the video upload date, files get the video's date instead of the download time. [`🎉 File Dates ↗`](/features/library-indexing/#file-dates)
 
-The extra file options (Split by Chapters / Remove Sponsor Segments / Keep cached versions, etc) are in the Edit Tags sheet, press the pencil icon beside the video title in the download sheet.
+The extra file options (Split by Chapters / Remove Sponsor Segments / Keep cached versions, etc) are behind the settings icon next to the output type in the download sheet.
 For playlists, press the gear button in the playlist download page.
 
 #### Downloaded Videos {#downloaded-videos}
@@ -128,7 +129,7 @@ In a playlist download page, the header counts the videos already in the chosen 
 
 - Files deleted outside Namida show as not downloaded again, checked when you come back to the app or open the downloads page. `🆕 v8.4.0`
 - Removing a task without deleting its file keeps the video marked as downloaded, as long as the file is in your library ("Add audio to local library"). `🆕 v8.4.0`
-- A file with the same name in the folder is skipped, or replaced if "Override old files in the same folder" is on (the gear button of a playlist download page). The download sheet warns about it before you start.
+- A file with the same name in the folder is skipped, or replaced if "Override old files in the same folder" is on (in the file options above). The download sheet warns about it before you start, and the warning icon in the filename field turns the option on or off.
 - In the downloads page, a downloaded task has more options (rename with its file / edit and download again / remove with or without its file).
 
 With the [cache](#caching):
@@ -147,7 +148,7 @@ Your downloaded audio (or any library track linked to the video) plays instead o
 Cut out sponsors, intros and other [SponsorBlock](#sponsorblock) segments from the downloaded file. The cut is lossless, and the cover art and tags are written again after it.
 
 - Turn it on with "Remove Sponsor Segments from Downloads" in the SponsorBlock settings, then pick which categories get removed. Sponsor, Self Promotion and Interaction Reminder are picked by default. [`⚙️ Configure SponsorBlock ↗`](/settings/5-youtube-settings/#sponsorblock)
-- The same tile shows in the Edit Tags sheet, press its pencil icon to pick different categories for that download only.
+- The same tile shows in the download file options, press its pencil icon to pick different categories for that download only.
 - Segments shorter than the minimum segment duration are kept.
 
 #### Chapter Downloads {#chapters-downloads}
@@ -185,6 +186,7 @@ Use these inside `%(...)s` to build the output filename, or the tags:
 | `video_title`, `fulltitle` | video full title |
 | `title` | extracted music title from video title (Navjaxx - **Fading Light** (Slowed)) |
 | `artist` | extracted music artist from video title (**Navjaxx** - Fading Light (Slowed)), or else `channel` |
+| `album` | album from the description of auto generated music uploads, or else `channel` `🆕 v8.9.0` |
 | `genre` | music genre, automatically set to Nightcore when the video title contains "nightcore" |
 | `ext` | format container extension (mp4, m4a, webm), added automatically if not specified |
 | `channel_fulltitle` | channel full name |
@@ -193,6 +195,7 @@ Use these inside `%(...)s` to build the output filename, or the tags:
 | `channel_url`, `uploader_url` | channel url |
 | `timestamp` | UNIX timestamp of the video, milliseconds since epoch |
 | `upload_date` | upload date of the video, converted to local time (yyyyMMdd) |
+| `release_date` | release date from the description of auto generated music uploads (yyyyMMdd), or else `upload_date` `🆕 v8.9.0` |
 | `view_count` | view count of the video |
 | `like_count` | like count of the video |
 | `description` | video description, links are wrapped in a markdown style |
@@ -289,6 +292,7 @@ Full comments support with replies. You can prefer top comments or newest commen
 Reading comments is free, writing and liking them needs a membership. [`📄 Membership ↗`](/membership/#benefits)
 
 Channel custom emojis, voice replies (shown as their transcript) and the "comments paused" notice are all shown. Closing the comment sheet with unsent text asks before discarding it. `🆕 v7.4.0`
+Gifs in comments show too (tap one to view or save it), and replies to replies open with their own Replies button. `🆕 v8.9.0`
 
 ### Takeout Import {#history-import}
 

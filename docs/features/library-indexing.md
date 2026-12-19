@@ -59,11 +59,11 @@ In Advanced, each sorter can be reversed on its own (like newest year first, the
 
 Text sorting ignores accents and reads numbers by their value, so `Ànteros` sits next to `Anteros`, and `2.mp3` comes before `10.mp3`. This applies to every text sort, including playlists and folders. `🆕 v7.4.0`
 
-Non latin titles and artists can also be sorted by their romanized form. [`⚙️ Configure Romanization ↗`](/settings/6-extras-settings/#romanization)
+Non latin titles and artists can also be sorted by their romanized form or by their sort tags. [`⚙️ Configure Romanization ↗`](/settings/6-extras-settings/#romanization)
 
 ### File Dates {#file-dates}
 
-Date Added and Date Modified come from the file itself. They decide the date sorts, [smart playlist](/features/smart-playlists/#date-rules) date rules, and Recently Added on the Home page (where a file that was just changed jumps to the top).
+Date Added and Date Modified come from the file itself. They decide the date sorts, [smart playlist](/features/smart-playlists/#date-rules) date rules, and Recently Added on the Home page (sorted by Date Added).
 
 So Namida can keep file dates:
 

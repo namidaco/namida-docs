@@ -84,7 +84,7 @@ Read non latin text in latin letters. Press it to open the options:
 - Language toggles, turn romanization off for the languages you can already read. `🆕 v8.4.0`
 - **Dictionary**, needed for Japanese kanji and Chinese characters. It's a one time download, done automatically when an option needs it. Press it again to delete it.
 
-Supported: Japanese (hiragana, katakana, kanji), Chinese, Korean, Greek, Cyrillic, Armenian and Georgian.
+Supported: Japanese (hiragana, katakana, kanji), Chinese, Korean, Hindi & Marathi (Devanagari), Punjabi (Gurmukhi), Greek, Cyrillic, Armenian and Georgian.
 Dictionary is only needed for kanji and Chinese.
 
 ::: callout info
@@ -103,7 +103,7 @@ Lyrics that contain any Japanese kana are read as Japanese, otherwise Chinese ch
 How lyrics are found: Namida looks for synced lyrics first, checking saved lyrics (the cache, files next to the track and your [lyrics folders](#lyrics-folders)), then the embedded lyrics tag, then plain `.txt` lyrics, then online databases, ending with a web search for plain lyrics.
 The lyrics source above limits this to only the local steps or only the internet steps.
 
-Files next to the track can be `.lrc`, `.wlrc`, `.ttml`, `.txt` or subtitle files (`.srt`, `.vtt`, `.sbv`, `.ssa`, `.ass`), as long as they share the track's filename.
+Files next to the track can be `.lrc`, `.elrc`, `.wlrc`, `.ttml`, `.txt` or subtitle files (`.srt`, `.vtt`, `.sbv`, `.ssa`, `.ass`), as long as they share the track's filename.
 Online databases are LRCLIB and KuGou. When both find lyrics, the one closest to the track duration is used, and the lyrics menu shows where each one came from.
 
 ::: callout tip

@@ -11,6 +11,31 @@ What each version added or changed, linked to where these docs explain it. Newes
 **Looking for every change?** This page only follows the docs. The full changelog of each version (fixes and improvements included) is on GitHub. [`📜 Stable Releases ↗`](https://github.com/namidaco/namida/releases) [`🧪 Beta Releases ↗`](https://github.com/namidaco/namida-snapshots/releases)
 :::
 
+## 🏷️ v8.9.0 {#v8-9-0}
+
+<!-- generated -->
+`🔄 13 updated sections`
+
+**🎉 Features**
+
+- [Playback](/features/playback/): 🔄 [Equalizer](/features/playback/#equalizer), [Lyrics Picker](/features/playback/#lyrics-picker)
+- [Subtitles](/features/subtitles/): 🔄 [Where They Come From](/features/subtitles/#sources)
+- [Tag Editor](/features/tag-editor/): 🔄 [Suggestions](/features/tag-editor/#suggestions), [Auto Extract from Filename](/features/tag-editor/#auto-extract)
+- [YouTube](/features/youtube/): 🔄 [Downloads](/features/youtube/#downloads), [Filename & Tags Formats](/features/youtube/#filename-formats), [Comments](/features/youtube/#comments)
+- [Home Screen Widget](/features/home-widget/): 🔄 [Appearance](/features/home-widget/#appearance)
+- [Automation & Other Apps](/features/automation/): 🔄 [What Other Apps Can Do](/features/automation/#what-apps-can-do), [Cheat Sheet](/features/automation/#cheat-sheet)
+
+**📄 Pages**
+
+- [Library](/pages/library/): 🔄 [Home](/pages/library/#home)
+
+**⚙️ Settings**
+
+- [Youtube](/settings/5-youtube-settings/): 🔄 [Downloads](/settings/5-youtube-settings/#downloads)
+<!-- /generated -->
+
+---
+
 ## 🏷️ v8.8.0 {#v8-8-0}
 
 <!-- generated -->

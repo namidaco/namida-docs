@@ -49,7 +49,7 @@ Paste an invite link or type the code, with the password if the room has one.
 On Android, opening an invite link opens the app and joins the room directly.
 
 ::: callout info
-A code alone only works for rooms on the Namida server. Rooms on your local network or on a custom server need the invite link (since it carries the address), unless a local room is public and shows in the list.
+A code alone only works for rooms on the Namida server. Rooms on a custom server need the invite link (since it carries the address). For a room on your local network, you can also type the host's IP address and then the code. The port is only needed when it isn't 62311 (the invite link shows it). Public local rooms also show in the list.
 :::
 
 - **Public rooms** are listed at the bottom, tap one to join. You can hide all rooms from a host you are not interested in.
@@ -69,7 +69,7 @@ The host picks what guests are allowed to do (control playback / add to queue / 
 
 Leaving as the host gives two choices (leave / close the party for everyone).
 If the host leaves, an admin (or the member who has been there the longest) becomes the host immediately and the party continues. If the host loses connection, everyone sees that the host is offline, and the same happens after a minute.
-A party hosted on your own device closes once you leave.
+A party hosted on your own device can't continue without it, so leaving closes it for everyone.
 
 ### Managing the Room {#host}
 

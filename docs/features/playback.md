@@ -101,7 +101,7 @@ From top to bottom:
 - Two tabs:
   - **Global**, applies to everything you play.
   - **Item**, applies to the current track or video only, anything you don't change there follows Global (a small icon shows when it has its own settings). Press reset to fall back to global, or turn on "Force use Global Config" to ignore per item settings.
-  - Press the save icon on a tab to save its settings as a preset, tap a preset to apply it to the open tab, or long press it for more options (save over / rename / delete). `🆕 v8.2.0` The Default chip restores original values (Global means app default, Item means back to following global). `🆕 v8.6.0`
+  - Press the save icon on a tab to save its settings as a preset, tap a preset to apply it to the open tab, or long press it (or tap the selected one) for more options (save over / rename / delete). `🆕 v8.2.0` The Default chip restores original values (Global means app default, Item means back to following global). `🆕 v8.6.0`
   - Long press (or right click) the audio effects icon in the player to apply or save a preset without opening Sound Control (Global / Item). `🆕 v8.8.0`
 - **Mono audio**, both sides play the same sound. `🆕 v7.8.0`
 - [Sound effects](#sound-effects). `🆕 v8.2.0`
@@ -119,14 +119,16 @@ Tap a value icon to type it precisely instead of dragging the slider.
 
 A parametric equalizer with as many bands as you want, on every platform. Old settings and presets carry over.
 
-- Drag a band on the curve to tune it, or long press an empty spot to add one. A Sliders view is there too.
+- Drag a band on the curve to tune it, or long press an empty spot to add one. The selected band's controls show under the curve (frequency / gain / Q wheels). `🔄 v8.9.0` A Sliders view is there too.
 - Any band type (peak / shelf / low pass / high pass / notch, etc), on both channels or just one.
 - Auto preamp and a limiter (when supported) keep boosts from distorting.
-- Built-in or your own presets, each can follow an [output device](#output-device). Long press a preset for more options (use for current device / save current bands / rename / delete).
+- Built-in or your own presets, each can follow one or more [output devices](#output-device). Long press a preset or tap the selected one for more options (use for current device / devices already using it / save current bands / rename / delete).
+- Devices without a preset share one equalizer, so switching back to them restores it.
 - Import from [AutoEq](https://autoeq.app) or Equalizer APO, or export as Equalizer APO text.
 
 ::: callout info
 On Windows, only Peak bands for now.
+On desktop, a preset follows a device only when you pick that device in [Output Device](#output-device) (System default counts as one device).
 On Android, long press "Open App" to pick an external equalizer app.
 :::
 
@@ -254,6 +256,7 @@ Search, shift or edit them from there, and: `🆕 v7.8.0`
 - The edit icon opens the lyrics in the lyrics editor, and Add starts new ones there. `🆕 v8.2.0` [`🎉 Lyrics Editor ↗`](/features/lyrics-editor/)
 - The ones in use are marked Active, tap others and press Save to use them instead.
 - Embed (from the ⋮ menu) writes them into the track's lyrics tag.
+- Copy (Plain) from the ⋮ menu of synced lyrics copies only the text, without timestamps. `🆕 v8.9.0`
 - "Prefer embedded lyrics" (global) shows when the track has embedded lyrics: Never, Synced `🆕 v8.2.0` (only when they're synced) or Always.
 - Ignore (from the ⋮ menu of fetched lyrics) hides them and stops fetching lyrics for that track. `🆕 v8.2.0`
 - Font Scale sets the lyrics size, for normal and fullscreen (and the widescreen player when opened from there `🆕 v8.4.0`).
