@@ -85,6 +85,10 @@ Translating lyrics automatically isn't planned because:
 - The engine also needs its own build for every platform, which makes the app bigger, and it uses a lot of memory while translating.
 - Machine translation of lyrics is often wrong (slang, wordplay, metaphors).
 
+### Plain Seekbar {#plain-seekbar}
+
+The waveform is a big part of how Namida looks, superior design that shows the quiet and loud parts of the track. A plain line would be too boring and would affect namida general design and aesthetic. [`🎉 Waveform Seekbar ↗`](/features/playback/#waveform)
+
 ### Marquee Effect {#marquee}
 
 Scrolling text is distracting and doesn't look so good. Long texts get faded out instead.
