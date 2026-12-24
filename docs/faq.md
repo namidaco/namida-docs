@@ -234,6 +234,33 @@ ffmpeg -y -i "path/to/file.flac" -map 0 -c:a flac -compression_level 5 -c:v copy
 
 `flac -t "path/to/file.flac"` tells whether a file is damaged.
 
+### Why was Namida created? {#why-namida}
+
+well hmmmm i just always wanted a good music player that links local library with youtube videos (to play MVs) and also to have waveform bar (and silly reason to show non squared artworks as is).
+and there was no good players really for me, 
+was mainly using Stellio player and many inspirations actually came from it (like side drawer / waveform).
+and before namida i tried working on harmonoid for a little bit before starting namida
+
+::: timeline
+== "Apr 2022"
+pc obtained
+== "Apr 2022 - Nov 2022"
+learning various things including flutter (for apps), blender (3d modeling/animations), UE5 (game landscapes) and others
+== "Nov 2022 - Jan 2023"
+tried working on new harmonoid ui which didn't work out in the end
+== "19 Jan 2023"
+took the decision and created namida project and started dev (i sucked but there was improvement over time)
+== "5 Oct 2023"
+v1 after daily work and crazy passion
+== "Oct 2023 - Now"
+still daily improving it ^^
+:::
+
+### What does Namida stands for? {#name-meaning}
+
+nothing interesting i js suck with names and namida just felt suitable, couldn't think of any other good name..
+and yeah it means tears but in my mind nami is related to water ocean rain wave etc so it's kinda vibey
+
 ---
 
 <sub>Author: @MSOB7YY<br>Writer: @claude</sub>

@@ -46,12 +46,13 @@ Then browse [Features](/features/) to see everything else, and [Tips & Tricks](/
 
 ### Philosophy {#philosophy}
 
-**Preservation.** Your data and your music outlive everything else:
+**Preservation.** Namida cares the most about preserving and exploring your memories. Music is like a time machine that allows you to live parts of your life again. Namida mainly tries to make this easier, that's also why [history](/features/playlists-history/#history) is the most important piece of Namida. Most of the features that set Namida apart rely on it ([home mixes](/pages/library/#home), [Lost Memories](/features/playlists-history/#lost-memories), [stats](/features/playlists-history/#stats), [tracks generation](/features/playlists-history/#generation), etc). See [`📒 Import Guide ↗`](/guides/beginner/#import-data) to bring your history and data from other apps.
+Your data and your music outlive everything else:
 
 - Streamed content is cached and playable offline, nothing is fetched twice for no reason.
 - The cache priority system protects what matters when cleaning up, and VIP items are never auto deleted. Private and deleted YouTube videos become VIP automatically.
 - Sync between devices only adds, it never wipes the other device's data.
-- Listens are never removed automatically. You can replace them, or remove them one by one (or a whole imported source at once), so your history stays truthful.
+- Listens are never removed automatically or in bulk. You can only replace them (changed files), or remove them one by one (also a whole imported source can still be removed at once), history should stay somewhat truthful.
 - Every queue is saved automatically and stays forever, the only way to remove one is to delete it yourself. [`📄 Queues Page ↗`](/pages/library/#queues)
 - The Refresh on Startup scan skips deletions, files that are no longer reachable don't get removed from your library suddenly. [`⚙️ Configure Refresh on Startup ↗`](/settings/2-indexer-settings/#refresh-on-startup)
 - Destructive actions like deleting files sit behind the advanced dialog and ask to confirm first. Deleted paths are saved to a file in the app data folder.
@@ -102,6 +103,11 @@ Every design choice comes after thoughtful decisions and series of refining, dow
 Parts built with AI have a disclaimer, [see here](https://github.com/namidaco/namida/issues/945) for more info.
 
 [**Why AI at all (rant) ↗**](/ai-usage/)
+
+### About {#about}
+
+[**What does Namida stand for? ↗**](/faq/#name-meaning)
+[**Why was Namida created? ↗**](/faq/#why-namida)
 
 ---
 
