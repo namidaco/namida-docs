@@ -81,6 +81,10 @@
   margin: 0;
 }
 
+.docmd-container.card .card-title svg {
+  color: var(--summer-accent);
+}
+
 /* Whole card opens its title link. */
 .grids .docmd-container.card .card-title a::after {
   content: "";

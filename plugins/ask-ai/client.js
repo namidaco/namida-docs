@@ -114,6 +114,7 @@
     var barInput = document.getElementById('docmd-ai-bar-input');
     var drawerInput = document.getElementById('docmd-ai-drawer-input');
     if (!config || !barInput || !drawerInput) return;
+    widgetObserver.disconnect();
 
     siteUrl = config.siteUrl || location.origin;
     var siteRoot = siteUrl.replace(/\/?$/, '/');
@@ -143,7 +144,7 @@
     document.addEventListener('docmd:page-mounted', onPageMounted);
   }
 
-  // -- docmd-ai.js loads first and mounts on DOMContentLoaded too, so the widget exists by then
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mount);
-  else mount();
+  // -- the bar on page load is a placeholder, docmd swaps in the full widget on first hover or focus
+  var widgetObserver = new MutationObserver(mount);
+  widgetObserver.observe(document.body, { childList: true });
 })();

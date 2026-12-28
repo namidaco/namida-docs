@@ -7,7 +7,8 @@ Available at [docs.namida.app](https://docs.namida.app).
 ## Run locally
 
 ```bash
-npx @docmd/core dev
+npm ci
+npm run dev
 ```
 
 ## Structure
