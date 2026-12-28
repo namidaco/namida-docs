@@ -67,8 +67,10 @@ Not so obvious features you might have missed.
 Long press a track (or tap its menu) for more than you might expect:
 
 - Tap the top part to open the track info, or the chips beside it open its bookmarks/chapters if available.
-- Play Next, Play After and Play Last. Play After adds it after the latest track you inserted, for stacking multiple tracks one after another.
-  - For a track or video that's already in the queue, long press them to move it there instead of adding it again.
+  - For several tracks (an album, artist, playlist, folder, queue or your selection), it opens Tracks Info: listens, charts, shared tags, missing tags and incomplete albums for just those tracks. Tap any value to open only its tracks, or press the share icon at the top to save it all as images. `🆕 v9.0.0`
+- Play Next, Play After and Play Last. Play After adds it after the last single track you added with Play Next or Play After, for stacking multiple tracks one after another.
+  - Long press them to move a track or video that's already in the queue. Open its menu from the player's queue or the [Queue tab](/pages/library/#current-queue).
+  - Tapping adds another copy by default. To ask first, enable [Ask before adding duplicates](/settings/3-playback-settings/#queue).
 - Repeat for N times before playing the next track.
 - Stop after this track, works on any upcoming track in the queue, not only the playing one.
 - Set Rating, Moods and Tags, they get their own [library pages](/pages/library/#moods-tags-rating). For many tracks at once, use the "Set Rating" icon beside Edit Tags.
@@ -79,7 +81,7 @@ Long press a track (or tap its menu) for more than you might expect:
 - Go to the album, artist or folder. With several albums or artists, tap a name to open it, or long press it to add more from it to the queue. The folder row also has a button to show the file in the file explorer (not on Android).
 - Add more from this Album, Artist or Folder to queue.
   - Long press the + to configure what gets added. `🆕 v8.2.0`
-- For many tracks: Play All (also in reverse order) and Shuffle, with a config icon to customize how they are added to the queue, and Statistics for a card with their listens and top tracks.
+- For many tracks: Play All (also in reverse order) and Shuffle, with a config icon to customize how they are added to the queue. Their listens and top tracks are in Tracks Info (tap the top part).
 - Cache keeps server tracks on your device for offline playback. [`🎉 Offline Caching ↗`](/features/media-servers/#offline-caching)
 - If a track is missing or fails to play, Update points it to its new file (matching files from your library are suggested first), and Skip moves to the next track if it's from the queue.
 
@@ -124,7 +126,7 @@ For many videos (a selection or a playlist's menu): Play All (also in reverse or
 - In the Home page, tap a Recent Queues card that was played from a playlist or folder to open that playlist or folder, or long press it to open its dialog. [`📄 Home Page ↗`](/pages/library/#home)
 - Open an album, artist or playlist dialog and press the edit icon at the top right to change its display image.
   - This only changes the display image, the audio files and their tags are untouched.
-- Open the dialog of an album, artist, playlist or folder and press Stats to see listen stats for just those tracks.
+- Tap the top part of an album, artist, playlist or folder dialog to see listen stats for just those tracks.
 - The current queue, the stats page, smart playlists and the listening party can be library tabs of their own. [`📄 Queue Tab ↗`](/pages/library/#current-queue) [`📄 Stats Tab ↗`](/pages/library/#stats)
 - Tabs with variants (like Tracks: Audio or Folders: Videos) share one slot in the navigation bar, long press it to switch. [`⚙️ Configure Library Tabs ↗`](/settings/6-extras-settings/#library-tabs)
   - Long pressing the YouTube tab jumps to one of its sections. `🆕 v8.2.0`
@@ -169,6 +171,7 @@ For many videos (a selection or a playlist's menu): Play All (also in reverse or
 - Most Played supports custom time ranges, see your top tracks of any period. Use the slider to navigate adjacent periods more easily, or pick a single day with a days radius.
 - Open a track's listens dialog, tap a listen to jump to that day in history, or use the button beside it to open Most Played for that range.
   - After jumping, arrows at the bottom move between its other listens. `🆕 v8.2.0`
+- The map icon in the years row shows your whole history as a map. `🆕 v9.0.0` [`🎉 Memory Map ↗`](/features/playlists-history/#memory-map)
 - Replace all listens of a track with another track, useful after re-downloading a file (Track's Dialog -> Advanced -> Replace all listens).
 - Imported a wrong source? [Remove it from history](/settings/8-advanced-settings/#remove-source-history) in one go.
 - The Stats page has charts for any time range, and a Your Year wrap up shows up on the Home page every December and January. [`📄 Stats Page ↗`](/pages/other/#stats)
@@ -227,6 +230,7 @@ Turn on `SCROLLBAR_THUMB_LABEL` in the [Extras Flags](/settings/6-extras-setting
 ### Desktop {#desktop-tips}
 
 - Rate the current track instantly with `Ctrl` + `Alt` + `1..9`, see all [Shortcuts](/features/shortcuts/).
+- Use the mouse wheel on the audio effects icon in the player to change the volume. `🆕 v9.0.0`
 - Assign your own system-wide hotkeys for playback actions from About, then Shortcuts.
 - `Ctrl` + `Alt` + `L` shrinks Namida into a small lyrics window, `Esc` brings it back. [`🎉 Mini Lyrics Window ↗`](/features/system-integration/#mini-lyrics)
 - On a wide window, the maximize icon at the top left of the expanded player opens a two pane layout with lyrics/queue beside the artwork/video. [`🎉 Widescreen Player ↗`](/features/playback/#widescreen-player)

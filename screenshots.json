@@ -31,7 +31,7 @@
   },
   "pages": {
     "/pages/library/": {
-      "home": ["home", "home_configure", "home_mix_dialog", "recently_added"],
+      "home": ["home", "home_configure", "home_mix_dialog", "home_mix_now_ago", "recently_added"],
       "tracks": ["tracks", "tracks_sort_menu", "tracks_sort"],
       "albums": ["albums", "album_page", "albums_type_menu"],
       "artists": ["artists", "artist_page", "artists_type_menu"],
@@ -73,7 +73,7 @@
     "/features/playback/": {
       "queue": ["player_queue", "queue_insertion", "player_queue_shuffle_menu", "player_queue_configure", "advanced_shuffle", "add_tracks_mood", "add_tracks_ratings"],
       "beat-matching": ["settings_playback_crossfade"],
-      "sound-control": ["sound_control", "sound_control_item", "player_audio_configure", "sound_control_precise", "sound_control_save_preset"],
+      "sound-control": ["sound_control", "sound_control_item", "player_audio_configure", "sound_control_precise", "sound_control_save_preset", "sound_presets_menu"],
       "equalizer": ["sound_equalizer", "sound_control_templates", "sound_control_band", "sound_control_eq_preset"],
       "output-device": ["sound_control_output"],
       "audio-path": ["audio_path"],
@@ -89,7 +89,7 @@
       "playlists": ["playlists", "playlist_menu", "playlists_add_menu", "create_playlist", "rename_playlist", "playlists_configure", "playlists_merge", "duplicates_dialog"],
       "playlist-tags": ["playlist_tags", "playlists_grouped", "playlist_tags_moods"],
       "smart-playlists": ["smart_playlists", "smart_playlist_moods"],
-      "history": ["history", "history_jump_to_day"],
+      "history": ["history", "history_jump_to_day", "history_grouped"],
       "most-played": ["most_played", "most_played_range_menu"],
       "stats": ["stats", "your_year"],
       "lost-memories": ["home_scrolled"],
@@ -103,6 +103,7 @@
     },
     "/features/tag-editor/": {
       "single": ["tag_editor", "tag_editor_more_fields", "tag_editor_fields"],
+      "artwork": ["tag_editor_artwork"],
       "multiple": ["tag_editor_multi", "tag_editor_tracks", "tag_editor_find_replace"]
     },
     "/features/lyrics-editor/": {
@@ -197,7 +198,8 @@
       "default-library-tab": ["settings_extras_default_tab"],
       "library-tabs": ["settings_extras_library_tabs"],
       "romanization": ["settings_extras_romanization"],
-      "flags": ["settings_extras_flags", "settings_extras_subpage_header", "settings_extras_lyrics_effects"],
+      "flags": ["settings_extras_flags", "settings_extras_subpage_header"],
+      "lyrics": ["settings_extras_lyrics_effects"],
       "filter-tracks-by": ["settings_extras_filter_search"],
       "lyrics-save-location": ["settings_extras_lyrics_save_location"],
       "ignore-prefixes": ["settings_extras_common_prefixes"],

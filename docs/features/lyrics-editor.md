@@ -123,7 +123,7 @@ Undo and redo are in the header, for everything you do in the editor.
 ### Latency {#latency}
 
 Latency is subtracted from every line or word synced while playing, for those who tend to press late. It is 0 by default and kept per device.
-Audio delay (like bluetooth headphones) is covered by the `VISUAL_TO_AUDIO_DELAY` [flag](/settings/6-extras-settings/#flags) instead, the editor takes it into account too.
+Audio delay (like bluetooth headphones) is covered by [Visual to Audio Delay](/settings/3-playback-settings/#visual-to-audio-delay) instead, the editor takes it into account too.
 
 ### Drafts {#drafts}
 
@@ -171,7 +171,7 @@ The saved lyrics are a normal LRC file that other players can read:
 - [🎉 Playback, Lyrics Picker](/features/playback/#lyrics-picker)
 - [⚙️ Extras, Lyrics](/settings/6-extras-settings/#lyrics)
 - [⚙️ Extras, Lyrics Save Location](/settings/6-extras-settings/#lyrics-save-location)
-- [⚙️ Extras, Flags](/settings/6-extras-settings/#flags)
+- [⚙️ Playback, Visual to Audio Delay](/settings/3-playback-settings/#visual-to-audio-delay)
 
 ---
 

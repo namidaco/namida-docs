@@ -18,12 +18,14 @@ Pinned playlists and smart playlists get a section of their own too. `🆕 v8.2.
 More album sections: Recently Added Albums, and Forgotten Albums (albums you played a lot but haven't heard in a while). `🆕 v8.9.0`
 
 Top Recents and Lost Memories have chips to pick how many days back or which year they show.
+The map icon beside Lost Memories opens your whole history as a map. `🆕 v9.0.0` [`🎉 Memory Map ↗`](/features/playlists-history/#memory-map)
 
 The mixes (empty ones move to the end):
 
 - **Recommended**, what you're into lately, and what you played around this time last year.
 - **Supremacy**, the playing track and the tracks you usually listen to with it.
 - **Now Ago**, tracks you usually play at this hour of the day.
+- **Memories**, tracks you played in past years around this date and hour. `🆕 v9.0.0`
 - **Top Recents**, your most played tracks of the last few days.
 - **Underrated**, tracks you played only a few times and haven't heard in a while (or barely played ones if they're favourites or rated high).
 - **Lost Partners**, tracks you used to play a lot but haven't heard in a long time (judged by how often you usually play each one).
@@ -45,8 +47,10 @@ What counts as one album is controlled by [`⚙️ Configure Album Identifiers �
 
 An album shows the year of its oldest track.
 An album page splits its tracks by disc and shows each disc's name (from the Disc Subtitle tag). A disc whose tracks have different Disc Subtitles gets a header for each one (like mono and stereo versions on one disc). Classical works (titles like `Work: I. Movement`) are grouped under the work name. `🔄 v8.8.0`
+When all tracks of an album have the same description (or synopsis), the album page shows it under the year, tap it to read all of it. `🆕 v9.0.0`
 
 Tap the albums count chip at the top left to show or hide singles, EPs and albums. The release type tag decides which is which (without it, one track albums count as singles). `🆕 v8.2.0`
+Other release types in your tags (like live or compilation) are listed there too, tap one to show only its albums, or press its minus icon to hide them. `🆕 v9.0.0`
 
 Long press the play button of an album card to change what it does (play / shuffle / play next / play last). `🆕 v8.6.5`
 
@@ -55,8 +59,11 @@ Long press the play button of an album card to change what it does (play / shuff
 Browse by Artists, Album Artists or Composers, press the type at the top left to switch.
 Multiple artists and composers in one tag get split by separators, and featured artists from titles can get their own entry. [`⚙️ Configure Separators ↗`](/settings/2-indexer-settings/#separators)
 
+MusicBrainz artist ids in the tags keep artists with the same name separate, and merge the different names of one artist (the artist page shows the other names). `🆕 v9.0.0` [`🎉 Edit the Ids ↗`](/features/tag-editor/#single)
+
 An artist page shows the years range of the artist's tracks, and a map icon that opens the [Artists Map](#artists-map) centered on that artist. `🆕 v7.4.0`
 Singles & EPs get their own row beside albums, long press a row icon to sort them. `🆕 v8.2.0`
+The page also shows albums where the artist is only the album artist (the tracks are credited to other artists). `🆕 v9.0.0`
 
 ### Discover {#discover}
 
@@ -95,6 +102,8 @@ Smart playlists also have their own full page, press the arrow next to their sec
 The tags row above the list filters playlists by their tags, pinned playlists stay at the top, and the checklist icon selects many at once. `🆕 v7.8.0` [`🎉 Playlist Tags ↗`](/features/playlists-history/#playlist-tags)
 
 Playlists can have a description (press edit in the playlist dialog). Sorting a playlist keeps its custom order, clearing the sorters can bring it back. `🆕 v8.2.0`
+
+Turn on Compact Layout from the configure icon at the top to replace the top buttons and the smart playlists row with two cards (Smart Playlists / Add). `🆕 v9.0.0`
 
 ### Folders {#folders}
 

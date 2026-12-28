@@ -30,6 +30,24 @@ Skip sponsor segments in videos, powered by [SponsorBlock](https://sponsor.ajay.
 
 Show the dislike count on videos, using data from [returnyoutubedislike.com](https://returnyoutubedislike.com/).
 
+### Mark Videos as Watched {#mark-videos-as-watched}
+
+`🔄 v9.0.0`
+
+Videos you play get marked as watched on your youtube account. On by default.
+
+### Link Like Button with Favourites {#link-like-button}
+
+`🔄 v9.0.0`
+
+Liking a video adds it to your Namida YouTube favourites, unliking or disliking removes it. On by default.
+
+### Data Saver {#data-saver}
+
+`🔄 v9.0.0`
+
+Load only the audio of videos to save data. Wi-Fi and mobile data each have their own level: Disable / Medium (excluding shorts) / Extreme. [`🎉 Data Saver ↗`](/features/youtube/#data-saver)
+
 ### Miniplayer {#miniplayer}
 
 - Youtube-style Miniplayer.
@@ -74,7 +92,6 @@ Choose what happens when opening a YouTube link with Namida (Play / Add to Queue
 
 Hidden experimental options. Press the flag icon at the top of the Youtube settings card to open them:
 
-- `MARK_VIDEO_WATCHED`, mark videos as watched on your account.
 - `TRY_EXTRACT_TAGS_INFO_FROM_DESCRIPTION`, pull tag info from the video description if needed.
 - `INNERTUBE_CLIENT`, change the client used for requests (can fix playback issues).
 - `WHITE_VIDEO_BG_IN_LIGHT_MODE`, fullscreen video uses the app background color instead of pure black.
@@ -85,7 +102,6 @@ Hidden experimental options. Press the flag icon at the top of the Youtube setti
 - `PREFER_MIX_PLAYLIST_AS_RELATED_VIDEOS`, use mixes for the related section (useful if related videos are _unrelated_).
 - `SHOW_LIKE_STATUS_ON_CARDS`, show your like status on video cards (can increase data usage).
 - `PREFER_LIKE_BUTTON_OVER_FAVOURITE`, show a like button instead of the heart in the notification, widgets and player while playing YouTube items (when signed in).
-- `LINK_LIKE_BUTTON_WITH_FAVOURITES`, liking a video adds it to your Namida YouTube favourites, unliking or disliking removes it.
 - `MAX_PAGE_CACHE_DURATION_VALIDITY`, how long cached pages stay valid.
 - `RESET_YOUTUBE_SESSION`, start a fresh YouTube session while keeping your accounts (can fix streaming issues). Namida also resets it on its own when playback keeps failing. `🆕 v8.2.0`
 - `COPY_YT_HISTORY_TO_LOCAL_HISTORY`, copy your YouTube watches to the local history, as listens of the local tracks linked to the same video.

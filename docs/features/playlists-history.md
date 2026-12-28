@@ -30,7 +30,7 @@ Normal playlists with custom order and the ability to set custom artworks. Also:
 - Remove Duplicates is in the playlist menu, under Advanced. `🆕 v7.8.0`
 - Adding tracks that are already in a playlist asks what to do (Add all / Add all and remove old ones / Add only missing / Merge + Sort by: Date Added).
 - Turn on "Add tracks at the beginning" in the Add to Playlist dialog to add new tracks at the top.
-- Add a description from the playlist menu -> Edit (YouTube playlists too), it shows on the playlist page. `🆕 v8.2.0`
+- Add a description from the playlist menu -> Edit (YouTube playlists too), it shows on the playlist page, tap it there to read all of it. `🆕 v8.2.0`
 
 ::: callout info
 Sorting a playlist's tracks keeps your custom order, clearing all sorters asks whether to restore it. Synced M3U files keep the custom order too. `🆕 v8.2.0`
@@ -70,10 +70,11 @@ History can be imported from other services, and listens can be replaced, never 
 
 Open a track's listens dialog to see every single listen. Tap a listen to jump to that exact day in history, or use the button beside it to open Most Played for that time range.
 After jumping, arrows at the bottom move between that track's other listens. `🆕 v8.2.0`
+A timeline beside the arrows shows its listens per month, tap a month to jump to it. `🆕 v9.0.0`
 Press the calendar icon in the listens dialog to see them on a calendar (listens per day and per month), tap a day to jump to it in history.
 
 Search the history with the search icon in the years row, only the listens of matching tracks are shown. `🆕 v8.2.0`
-Press the group icon at the end of the years row to show repeated listens as one item with their count, either listens of the same track in a row (Successive) or all its listens in a day (Daily). `🆕 v8.8.0` [`⚙️ Configure Grouping ↗`](/settings/6-extras-settings/#flags)
+Press the group icon at the end of the years row to show repeated listens as one item with their count, either listens of the same track in a row (Successive) or all its listens in a day (Daily). `🆕 v8.8.0`
 
 [`📄 History Tips ↗`](/tips/#history-tips)
 
@@ -90,13 +91,28 @@ Find your top tracks based on your history record, with a custom time range to s
 `🆕 v7.0.0`
 
 Charts built from your history, and a yearly wrap up. See [`📄 Stats Page ↗`](/pages/other/#stats) and [`📄 Your Year Page ↗`](/pages/other/#your-year).
-Any album, artist, playlist or folder dialog also has a Stats entry with listen stats for just those tracks.
+Tap the top part of any album, artist, playlist or folder dialog for Tracks Info, with listen stats, listens over time, a listening clock and more charts for just those tracks. `🆕 v9.0.0`
 
 Top tracks and discoveries have a menu (play / shuffle / save as a playlist). `🆕 v8.2.0` [`📄 Stats Charts ↗`](/pages/other/#charts)
 
 ### Lost Memories {#lost-memories}
 
 Meet the tracks you listened to around this time, but N years ago.
+
+### Memory Map {#memory-map}
+
+`🆕 v9.0.0`
+
+Your whole history on one map, navigate your memories.
+Open it with the map icon in the years row of history, or beside Lost Memories on the Home page. YouTube history has its own map.
+
+The buttons at the top right switch between 3 views:
+
+- **Months** and **Weeks**, a circle for the most played song of each one (slightly bigger when you listened more overall).
+- **Played Together**, groups of songs you usually play together. Pick a year at the top left to see only that year.
+
+Tap a circle to open the most played songs of its month, then tap a song for a timeline of the other months you played it a lot in.
+In Played Together, zoom in to see the songs of a group, then tap a song to see what you usually play with it.
 
 ### Smort Tracks Generation {#generation}
 

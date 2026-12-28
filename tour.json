@@ -232,13 +232,7 @@
             { "shot": "party_reactions", "title": "Reactions", "text": "React to what's playing, with your own emojis." }
           ]
         },
-        {
-          "shot": "sync_manager", "title": "Sync", "text": "Sync your data between all your devices.",
-          "branch": [
-            { "shot": "sync_connect_ip", "href": "/features/sync/#connect-by-ip", "title": "Connect by IP", "text": "Connect by address when devices can't find each other." },
-            { "shot": "sync_diagnostics", "href": "/features/sync/#diagnostics", "title": "Diagnostics", "text": "A shareable report when something won't connect." }
-          ]
-        },
+        { "shot": "sync_manager", "title": "Sync", "text": "Sync your data between all your devices." },
         { "shot": "your_year", "level": "medium", "title": "Your Year", "text": "Look back at your year in music." },
         {
           "shot": "tag_editor", "level": "medium", "title": "Tag Editor", "text": "A powerful tag editor, from a single track to your whole library.",
@@ -273,7 +267,7 @@
             { "shot": "selection_expanded", "title": "Selection", "text": "Select tracks from different pages, then act on all of them at once." },
             { "shot": "track_info", "href": "/tips/#info-sorting", "title": "Track Info", "text": "Tap any field to copy it." },
             { "shot": "track_stats", "title": "Moods, Tags & Rating", "text": "Give tracks moods, tags and a rating, each one gets its own page." },
-            { "shot": "stats_card", "title": "Statistics", "text": "Listens and top tracks of any album, artist or selection." },
+            { "shot": "stats_card", "title": "Tracks Info", "text": "Listens and charts for any album, artist or selection." },
             { "shot": "track_color_palette", "title": "Track Colors", "text": "Edit the colors of any track, and pick a mix." },
             { "shot": "home_configure", "title": "Home Sections", "text": "Turn Home sections on or off, and reorder them." }
           ]
@@ -327,14 +321,6 @@
             ]
           }
         }
-      ]
-    },
-    {
-      "title": "Android",
-      "color": "amber",
-      "stops": [
-        { "shot": "track_set_as", "platforms": ["android"], "level": "medium", "title": "Set As", "text": "Use any track as your ringtone, notification sound or alarm." },
-        { "shot": "settings_playback_notification_buttons", "platforms": ["android"], "level": "medium", "title": "Notification Buttons", "text": "Pick and reorder the buttons in the media notification." }
       ]
     }
   ],
@@ -442,7 +428,9 @@
         { "title": "Open With & Share", "href": "/features/system-integration/#open-with" },
         { "title": "USB Direct Access", "href": "/features/playback/#usb-direct" },
         { "title": "Android Auto & Wear OS", "level": "advanced", "href": "/features/system-integration/#media-controls" },
-        { "title": "NFC Tags", "level": "advanced", "href": "/features/system-integration/#open-with" }
+        { "title": "NFC Tags", "level": "advanced", "href": "/features/system-integration/#open-with" },
+        { "title": "Set as Ringtone", "level": "advanced", "href": "/tips/#advanced-dialog" },
+        { "title": "Notification Buttons", "level": "advanced", "href": "/settings/3-playback-settings/#notification-buttons" }
       ]
     }
   ]

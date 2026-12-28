@@ -11,13 +11,46 @@ What each version added or changed, linked to where these docs explain it. Newes
 **Looking for every change?** This page only follows the docs. The full changelog of each version (fixes and improvements included) is on GitHub. [`📜 Stable Releases ↗`](https://github.com/namidaco/namida/releases) [`🧪 Beta Releases ↗`](https://github.com/namidaco/namida-snapshots/releases)
 :::
 
-## 🏷️ v8.9.0 {#v8-9-0}
+## 🏷️ v9.0.0 {#v9-0-0}
 
 <!-- generated -->
-`🔄 13 updated sections`
+`🆕 1 new section` `🔄 31 updated sections`
 
 **🎉 Features**
 
+- [Playback](/features/playback/): 🔄 [Sound Control](/features/playback/#sound-control), [Bit-perfect](/features/playback/#bit-perfect), [Lyrics](/features/playback/#lyrics), [Sleep Timer](/features/playback/#sleep-timer)
+- [Playlists & History](/features/playlists-history/): 🆕 [Memory Map](/features/playlists-history/#memory-map) · 🔄 [History](/features/playlists-history/#history), [Stats & Your Year](/features/playlists-history/#stats)
+- [Tag Editor](/features/tag-editor/): 🔄 [Single Track Editing](/features/tag-editor/#single), [Artwork](/features/tag-editor/#artwork), [Suggestions](/features/tag-editor/#suggestions)
+- [Listening Party](/features/party/): 🔄 [Starting a Party](/features/party/#create)
+- [System Integration](/features/system-integration/): 🔄 [Media Controls](/features/system-integration/#media-controls), [Mini Lyrics Window](/features/system-integration/#mini-lyrics)
+
+**📄 Pages**
+
+- [Library](/pages/library/): 🔄 [Home](/pages/library/#home), [Albums](/pages/library/#albums), [Artists](/pages/library/#artists), [Playlists](/pages/library/#playlists)
+- [Other Pages](/pages/other/): 🔄 [Stats](/pages/other/#stats), [Charts](/pages/other/#charts), [Your Year](/pages/other/#your-year)
+
+**⚙️ Settings**
+
+- [Playback](/settings/3-playback-settings/): 🔄 [Visual to Audio Delay](/settings/3-playback-settings/#visual-to-audio-delay), [Queue](/settings/3-playback-settings/#queue)
+- [Youtube](/settings/5-youtube-settings/): 🔄 [Mark Videos as Watched](/settings/5-youtube-settings/#mark-videos-as-watched), [Link Like Button with Favourites](/settings/5-youtube-settings/#link-like-button), [Data Saver](/settings/5-youtube-settings/#data-saver)
+- [Extras](/settings/6-extras-settings/): 🔄 [Show Last Played in Lists](/settings/6-extras-settings/#last-played-in-lists), [Lyrics](/settings/6-extras-settings/#lyrics)
+
+**📌 More**
+
+- [Tips & Tricks](/tips/): 🔄 [Track Menu](/tips/#track-menu), [History](/tips/#history-tips), [Desktop](/tips/#desktop-tips)
+- [Membership](/membership/): 🔄 [What It Unlocks](/membership/#benefits), [Tiers](/membership/#tiers)
+<!-- /generated -->
+
+---
+
+## 🏷️ v8.9.0 {#v8-9-0}
+
+<!-- generated -->
+`🔄 14 updated sections`
+
+**🎉 Features**
+
+- [Library & Indexing](/features/library-indexing/): 🔄 [Title & Artist from Filename](/features/library-indexing/#title-artist-from-filename)
 - [Playback](/features/playback/): 🔄 [Equalizer](/features/playback/#equalizer), [Lyrics Picker](/features/playback/#lyrics-picker)
 - [Subtitles](/features/subtitles/): 🔄 [Where They Come From](/features/subtitles/#sources)
 - [Tag Editor](/features/tag-editor/): 🔄 [Suggestions](/features/tag-editor/#suggestions), [Auto Extract from Filename](/features/tag-editor/#auto-extract)
@@ -39,7 +72,7 @@ What each version added or changed, linked to where these docs explain it. Newes
 ## 🏷️ v8.8.0 {#v8-8-0}
 
 <!-- generated -->
-`🔄 10 updated sections`
+`🔄 9 updated sections`
 
 **🎉 Features**
 
@@ -55,10 +88,6 @@ What each version added or changed, linked to where these docs explain it. Newes
 
 - [Library](/pages/library/): 🔄 [Albums](/pages/library/#albums)
 - [Other Pages](/pages/other/): 🔄 [Your Year](/pages/other/#your-year)
-
-**⚙️ Settings**
-
-- [Extras](/settings/6-extras-settings/): 🔄 [Flags](/settings/6-extras-settings/#flags)
 <!-- /generated -->
 
 ---
@@ -66,11 +95,11 @@ What each version added or changed, linked to where these docs explain it. Newes
 ## 🏷️ v8.6.7 {#v8-6-7}
 
 <!-- generated -->
-`🔄 5 updated sections`
+`🔄 4 updated sections`
 
 **🎉 Features**
 
-- [Playback](/features/playback/): 🔄 [Bit-perfect](/features/playback/#bit-perfect), [Lyrics](/features/playback/#lyrics)
+- [Playback](/features/playback/): 🔄 [Lyrics](/features/playback/#lyrics)
 - [Sync](/features/sync/): 🔄 [What Gets Synced](/features/sync/#data)
 
 **📄 Pages**
@@ -229,7 +258,7 @@ What each version added or changed, linked to where these docs explain it. Newes
 ## 🏷️ v8.2.0 {#v8-2-0}
 
 <!-- generated -->
-`✨ 1 new page` `🆕 16 new sections` `🔄 78 updated sections`
+`✨ 1 new page` `🆕 16 new sections` `🔄 79 updated sections`
 
 ::: callout tip
 ✨ New page: [Lyrics Editor](/features/lyrics-editor/)
@@ -259,7 +288,7 @@ What each version added or changed, linked to where these docs explain it. Newes
 
 - [Settings](/settings/)
 - [Indexer](/settings/2-indexer-settings/): 🔄 [Add Folder](/settings/2-indexer-settings/#add-folder), [Separators](/settings/2-indexer-settings/#separators), [Include Videos](/settings/2-indexer-settings/#include-videos)
-- [Playback](/settings/3-playback-settings/): 🆕 [Notification Buttons](/settings/3-playback-settings/#notification-buttons), [Next/Previous Jump Between Chapters](/settings/3-playback-settings/#skip-buttons-chapters) · 🔄 [Crossfade](/settings/3-playback-settings/#crossfade)
+- [Playback](/settings/3-playback-settings/): 🆕 [Notification Buttons](/settings/3-playback-settings/#notification-buttons), [Next/Previous Jump Between Chapters](/settings/3-playback-settings/#skip-buttons-chapters) · 🔄 [Crossfade](/settings/3-playback-settings/#crossfade), [Queue](/settings/3-playback-settings/#queue)
 - [Customizations](/settings/4-customization-settings/): 🔄 [Track Tile Customization](/settings/4-customization-settings/#track-tile), [Track Actions](/settings/4-customization-settings/#track-actions)
 - [Youtube](/settings/5-youtube-settings/): 🔄 [Flags](/settings/5-youtube-settings/#flags)
 - [Extras](/settings/6-extras-settings/): 🔄 [Library Tabs](/settings/6-extras-settings/#library-tabs), [Lyrics](/settings/6-extras-settings/#lyrics), [Flags](/settings/6-extras-settings/#flags)
@@ -353,7 +382,7 @@ What each version added or changed, linked to where these docs explain it. Newes
 ## 🏷️ v7.4.0 {#v7-4-0}
 
 <!-- generated -->
-`✨ 1 new page` `🆕 10 new sections` `🔄 29 updated sections`
+`✨ 1 new page` `🆕 11 new sections` `🔄 29 updated sections`
 
 ::: callout tip
 ✨ New page: [Listening Party](/features/party/)
@@ -380,7 +409,7 @@ What each version added or changed, linked to where these docs explain it. Newes
 - [Settings](/settings/): 🔄 [Quick Tiles](/settings/#quick-tiles)
 - [Indexer](/settings/2-indexer-settings/): 🔄 [Separators](/settings/2-indexer-settings/#separators)
 - [Youtube](/settings/5-youtube-settings/): 🔄 [SponsorBlock](/settings/5-youtube-settings/#sponsorblock)
-- [Extras](/settings/6-extras-settings/): 🆕 [Romanization](/settings/6-extras-settings/#romanization) · 🔄 [Library Tabs](/settings/6-extras-settings/#library-tabs), [Flags](/settings/6-extras-settings/#flags)
+- [Extras](/settings/6-extras-settings/): 🆕 [Show Last Played in Lists](/settings/6-extras-settings/#last-played-in-lists), [Romanization](/settings/6-extras-settings/#romanization) · 🔄 [Library Tabs](/settings/6-extras-settings/#library-tabs), [Flags](/settings/6-extras-settings/#flags)
 - [Backup & Restore](/settings/7-backup-restore-settings/): 🔄 [Import data](/settings/7-backup-restore-settings/#import-data)
 - [Advanced](/settings/8-advanced-settings/): 🔄 [Cache Limits](/settings/8-advanced-settings/#cache-limits), [Clear Caches](/settings/8-advanced-settings/#clear-caches)
 <!-- /generated -->

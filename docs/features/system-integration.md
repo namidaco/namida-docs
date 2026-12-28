@@ -37,7 +37,7 @@ Namida shows standard media controls wherever the system offers them:
 
 - Notification and lock screen, with play, pause, next, previous and seek, plus buttons you pick and reorder (favourite / shuffle / repeat / chapters / sleep timer / add to playlist, etc). `🆕 v8.2.0` [`⚙️ Configure Notification Buttons ↗`](/settings/3-playback-settings/#notification-buttons)
 - Headset and Bluetooth buttons.
-- Android Auto and Wear OS, where Namida shows up as a media app with the current queue to play from (repeat and shuffle included). The queue can be turned off with the `ANDROID_AUTO_AND_WEAR` [flag](/settings/6-extras-settings/#integrations). `🆕 v8.2.0`
+- Android Auto and Wear OS, where Namida shows up as a media app to play from the current queue (repeat and shuffle included) or your library (folders / playlists / artists / albums / genres). Turn both off with the `ANDROID_AUTO_AND_WEAR` [flag](/settings/6-extras-settings/#integrations). `🆕 v8.2.0` `🔄 v9.0.0`
 - Windows media keys and the media flyout (with a timeline you can seek on).
 - Linux desktop media widgets and shell extensions, through MPRIS (with the file location, so widgets can find lyrics files next to the track).
 - The iOS lock screen and Control Center, and the macOS Now Playing widget and media keys. `🆕 v8.5.0`
@@ -101,6 +101,11 @@ Closing the window minimizes to the tray instead of quitting, unless you tell it
 
 A small window showing the current lyrics line (good for keeping lyrics around while you do something else).
 Open it from the tray menu or with `Ctrl` + `Alt` + `L`, press `Esc` or the same shortcut to go back to the normal window.
+
+Hover over the window for playback buttons. The ⋯ button beside them has more options: `🆕 v9.0.0`
+
+- Lock window, so it can't be moved or resized by mistake.
+- Customizations, pick a layout (Current line / Current + next / Alternating / Scrolling) and change the effects, text, colors and background.
 
 [`🎉 Shortcuts feature ↗`](/features/shortcuts/)
 

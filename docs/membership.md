@@ -20,7 +20,8 @@ A membership is how you support the project and keep it growing. As a thank you,
 | Comments, subscribing & channel notifications | `cutie` |
 | Save to library, edit & delete playlists | `cutie` |
 | Hide or turn off notifications | `cutie` |
-| Create a listening party on the Namida server | `cutie` |
+| Create a small listening party on the Namida server `🆕 v9.0.0` | Free, just sign in to Patreon |
+| Create public & bigger listening parties on the Namida server | `cutie` |
 | Party Mode & Crossfade | `cutie`, or 3 [eggs](#eggs) each |
 | Extra effects: starfield, galaxy, aurora, fireworks & deep ocean `🆕 v7.8.0` | `cutie`, or 2 [eggs](#eggs) each (3 for galaxy) |
 | Extra visualizers: mirrored bars, outline, glow & edge lights `🆕 v7.8.0` | `cutie`, or 2 [eggs](#eggs) each |
@@ -96,15 +97,16 @@ No membership? Go egg hunting. Namida hides eggs all around the app, and you can
 | `patootie` | $20 / month | up to 200 members, 4 open rooms |
 
 Each tier includes everything from the tiers below it. [`🎉 Listening Party ↗`](/features/party/#create)
+Without a membership, you can open 1 room by signing in to Patreon (up to 10 members, closes after 6 hours). `🆕 v9.0.0`
 
 ### Getting One {#get}
 
-Open the membership page from Settings -> Youtube -> Manage Your Accounts, then press the membership tile. It shows your current tier and what it unlocks. The same page opens from the "Manage" button when something needs a membership.
+Open the membership page from Settings -> Youtube -> Manage Your Accounts, then press the membership tile (or press Membership in Settings -> About). It shows your current tier and what it unlocks. The same page opens from the "Manage" button when something needs a membership.
 
 There are two ways to get one:
 
-- **Patreon**, subscribe on [Patreon](https://patreon.com/namidaco), then press "Sign in to your patreon account" in the membership page. If the browser doesn't bring you back to Namida, press "Issues?" and paste the link it ended on.
-- **Coupon**, donate through [kofi](https://ko-fi.com/namidaco) or [buymeacoffee](https://buymeacoffee.com/namidaco) and you get a coupon code by email (which can take a few days). Enter the code and your email in the Coupon section, then press Claim. The page shows when it expires.
+- **Patreon**, subscribe on [Patreon](https://patreon.com/namidaco/membership), then press "Sign in" in the membership page. If the browser doesn't bring you back to Namida, press "Issues?" and paste the link it ended on.
+- **Coupon**, donate through [kofi](https://ko-fi.com/namidaco) or [buymeacoffee](https://buymeacoffee.com/namidaco) and you get a coupon code by email. Enter the code and your email in the Coupon section, then press Claim. The page shows when it expires.
   - A coupon works on one device at a time. To move it to a new device, claim it there, press Reset and enter the code sent to the coupon email. `🆕 v8.5.0`
 
 ::: callout info

@@ -12,7 +12,7 @@ toc: false
 No. Searching, playing, liking, downloading, browsing your playlists and most other things are free.
 
 - A membership unlocks some newly added YouTube features (on top of supporting the project). They only make sense when signed in to your account.
-- Get it through [Patreon](https://patreon.com/namidaco). Donations through [kofi](https://ko-fi.com/namidaco) or [buymeacoffee](https://buymeacoffee.com/namidaco) get a coupon by email (which can take a few days).
+- Get it through [Patreon](https://patreon.com/namidaco/membership). Donations through [kofi](https://ko-fi.com/namidaco) or [buymeacoffee](https://buymeacoffee.com/namidaco) get a coupon by email.
 - Sign in from Settings -> Youtube -> Manage Your Accounts -> Add account. [`⚙️ Configure Accounts ↗`](/settings/5-youtube-settings/#accounts)
 - See [Membership](/membership/) for what it unlocks and how to get it.
 
@@ -39,7 +39,7 @@ The two are separate, a playlist made in Namida doesn't show in your account and
 
 ### Why can't local tracks and YouTube videos play in the same queue? {#local-youtube-queue}
 
-The local library and YouTube are two separate sections, and only one queue plays at a time. Playing or adding one kind while the other is playing replaces the queue (turn on the `ASK_BEFORE_REPLACING_QUEUE` [flag](/settings/6-extras-settings/#flags) to get asked first).
+The local library and YouTube are two separate sections, and only one queue plays at a time. Playing or adding one kind while the other is playing replaces the queue (turn on [Ask before replacing the queue](/settings/3-playback-settings/#queue) to get asked first).
 
 They are kept apart because each kind works differently:
 

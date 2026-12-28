@@ -19,6 +19,8 @@ Add the Explicit field from Tag Fields too, then pick Explicit or Clean from the
 
 Add the Disc Subtitle field from Tag Fields to name a disc, the album page shows it above that disc's tracks. `🆕 v8.8.0` [`📄 Albums ↗`](/pages/library/#albums)
 
+Add the MusicBrainz Artist ID and MusicBrainz Album Artist ID fields from Tag Fields to separate artists with the same name, or merge the names of one artist. `🆕 v9.0.0` [`📄 Artists ↗`](/pages/library/#artists)
+
 ### Multiple Tracks Editing {#multiple}
 
 Select multiple tracks and edit them at once (unchanged fields remain untouched). Useful for fixing a whole album or artist.
@@ -44,15 +46,16 @@ Ratings are written to the tag other players read for that file type, keeping th
 
 `🔄 v8.6.0`
 
-Press the pencil on the artwork (or Edit Artwork when editing many tracks) to open the artwork options (Pick from storage / Paste / Search: Google / Folder / YouTube / Crop / Remove). Changes apply when you save.
+Press the pencil on the artwork (or Edit Artwork when editing many tracks) to open the artwork options (Pick from storage / Paste / Search: Google / Last.fm / Folder / YouTube / Crop / Remove). Changes apply when you save.
 The Edit Artwork action of artwork gestures opens the tag editor with these options already shown.
 
 - Folder uses the cover image in the track's folder.
 - YouTube uses the thumbnail of the linked video (a square cover for music uploads).
 - Search: Google opens an image search for the album cover in the browser, using the artist, album and title currently typed in the fields.
+- Last.fm shows the images it has for the album to pick one, and "Open: Last.fm" opens its page. `🆕 v9.0.0`
 - Crop cuts a part of the image, square by default.
 
-Playlist, album and artist artworks use the same options and save instantly (albums and artists also get Last.fm images). `🔄 v8.6.5`
+Playlist, album and artist artworks use the same options and save instantly (playlists have no Last.fm images). `🔄 v8.6.5`
 
 ### Suggestions {#suggestions}
 
@@ -63,6 +66,7 @@ The same suggestions show up while building [`🎉 Smart Playlists ↗`](/featur
 
 Language suggests every language, the ones written in the script of the lyrics or title first. `🆕 v8.2.0`
 Release Type also suggests the standard types (album / single / EP / broadcast / other).
+Genre suggests the genres of the same album and artist first. `🆕 v9.0.0`
 
 When editing a single track, title, artist and album also suggest the parts of the filename, and album suggests the folder name too. These suggestions show first when you tap the field. `🆕 v8.9.0`
 

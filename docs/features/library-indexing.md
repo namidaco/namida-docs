@@ -28,6 +28,20 @@ Values tagged separately in the file (like several artist fields) are kept whole
 
 You control all the separators and their blacklisted words. Featured artists in titles can also get their own entry. [`⚙️ Configure Separators ↗`](/settings/2-indexer-settings/#separators) [`📒 Blacklist Guide ↗`](/guides/beginner/#separator-blacklist)
 
+### Title & Artist from Filename {#title-artist-from-filename}
+
+`🔄 v8.9.0`
+
+A file with an empty title or artist tag gets the missing one from its filename, like `Artist - Title.mp3`:
+
+- **Empty title**: the part matching the artist tag is removed, and the rest is the title. If nothing matches, the whole filename is the title.
+- **Empty artist**: the first part is the artist, or the last part if the filename starts with the title.
+- **Both empty**: the first part is the artist, and the rest is the title.
+
+A dash without spaces around it doesn't split the name (`Spider-Man`), and a track number at the start is skipped (`01 - Title.mp3`).
+
+This only changes what Namida shows. To write the tags into the file, use the tag editor. [`🎉 Auto Extract ↗`](/features/tag-editor/#auto-extract)
+
 ### Filtering {#filtering}
 
 Prevent duplicated tracks, set minimum file size & duration, blacklist extensions and respect `.nomedia`. [`⚙️ Configure Indexer ↗`](/settings/2-indexer-settings/)

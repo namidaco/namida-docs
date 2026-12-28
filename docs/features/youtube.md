@@ -34,7 +34,7 @@ Namida keeps two Data Saver values (one for Wi-Fi and one for mobile data), so y
 
 Cached videos still play as videos, no matter the level.
 
-Data Saver is available in the player, not in settings: press the video quality button, it sits at the top of the list and shows the current level.
+Data Saver is available in the [YouTube settings](/settings/5-youtube-settings/#data-saver) and in the player: press the video quality button, it sits at the top of the list and shows the current level.
 
 ### Subtitles {#subtitles}
 

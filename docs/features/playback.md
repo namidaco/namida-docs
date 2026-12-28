@@ -20,7 +20,7 @@ A persistent and reliable queue system, your sessions are saved for later usage.
   - For the playing track, there's also a notification button, an artwork gesture action and `Ctrl` + `Space`. `🆕 v8.2.0`
 - Insert after latest inserted, for stacking several tracks in order.
 - Search inside the queue with the search icon at its top (best matches first), tap a result to jump to it. `🆕 v8.4.0`
-- With the `ASK_BEFORE_REPLACING_QUEUE` [flag](/settings/6-extras-settings/#flags), playing something new asks what to do with the queue (replace / keep / add the new tracks next, after or last). The "Play (Choose)" gesture action always asks. `🆕 v8.2.0`
+- With [Ask before replacing the queue](/settings/3-playback-settings/#queue) on, playing something new asks what to do with the queue (replace / keep / add the new tracks next, after or last). The "Play (Choose)" gesture action always asks. `🆕 v8.2.0`
 - Play modes when playing from search (selected track only / search results / album / first artist / first genre).
 - Recommended & Similar Release Date, add tracks you usually listen to with the current one, or released around the same time. [`🎉 Tracks Generation ↗`](/features/playlists-history/#generation)
 
@@ -103,6 +103,7 @@ From top to bottom:
   - **Item**, applies to the current track or video only, anything you don't change there follows Global (a small icon shows when it has its own settings). Press reset to fall back to global, or turn on "Force use Global Config" to ignore per item settings.
   - Press the save icon on a tab to save its settings as a preset, tap a preset to apply it to the open tab, or long press it (or tap the selected one) for more options (save over / rename / delete). `🆕 v8.2.0` The Default chip restores original values (Global means app default, Item means back to following global). `🆕 v8.6.0`
   - Long press (or right click) the audio effects icon in the player to apply or save a preset without opening Sound Control (Global / Item). `🆕 v8.8.0`
+  - That menu has a volume slider too. On desktop, hovering over the icon shows the slider, and the mouse wheel on the icon changes the volume. `🆕 v9.0.0`
 - **Mono audio**, both sides play the same sound. `🆕 v7.8.0`
 - [Sound effects](#sound-effects). `🆕 v8.2.0`
 
@@ -150,21 +151,21 @@ The bass enhancer lifts the bass and adds harmonics so small speakers sound deep
 `🆕 v7.8.0`
 
 Pick where Namida plays, it's remembered for when the device reconnects.
-On desktop, a missing or busy output device pauses playback with a message (instead of skipping every track).
+On desktop, a busy output device pauses playback with a message (instead of skipping every track), and a missing one is replaced by the system default until it's back.
 
 #### Bit-perfect {#bit-perfect}
 
 The file reaches your output device exactly as it's stored, nothing changes it on the way.
 
 - **Android**: needs Android 14+ and an output that supports it (usually a USB DAC), or [USB direct access](#usb-direct) on any version.
-  - A USB DAC without bit-perfect support plays each track at its own sample rate instead. This isn't bit-perfect, so Namida's effects keep working and Android's volume and effects still apply. `🆕 v8.6.7`
+  - A USB DAC without bit-perfect support plays through Android's normal output instead. This isn't bit-perfect, so Namida's effects keep working and Android's volume and effects still apply.
 - **Windows, Linux & macOS**: every effect is skipped, and only Namida uses the output device while playing.
 - **iOS**: every effect is skipped, and the output follows each track's sample rate (with a short gap between tracks of different rates). `🆕 v8.5.0`
 
 Anything that changes the audio (like the equalizer or speed) is turned off while Bit-perfect is on.
 
 ::: callout warning
-With USB direct access and a DAC without its own volume control, bit-perfect tracks play at full volume. Lower the volume on your headphones or amp first.
+On Android, some DACs ignore the volume and play bit-perfect tracks at full volume. Bit-perfect stays off on any DAC that may do this until you tap the Bit-perfect card and confirm (the volume works normally until then). Take off your headphones or turn down your amp before confirming. `🔄 v9.0.0`
 :::
 
 Not using Bit-perfect? Playback still got better for everyone, see [Audio Quality](#audio-quality).
@@ -178,7 +179,7 @@ Namida drives your USB DAC itself instead of going through Android, so bit-perfe
 1. Connect the DAC and turn on USB direct access.
 2. Allow access when Android asks. Android can also offer Namida as the default app, which skips the question next time (not offered for DACs with a microphone).
 
-- Volume keys work as usual. DACs with their own volume control keep the audio untouched.
+- Volume keys work as usual. DACs with their own volume control keep the audio untouched, other DACs need [your confirmation](#bit-perfect) for Bit-perfect.
 - Unplugging the DAC pauses playback, like unplugging headphones.
 - Crossfade, Loudness Enhancer and other apps' sounds are off while the DAC is in use.
 
@@ -246,7 +247,7 @@ The simple lyrics line under the artwork shows translations and romanizations to
 Choose where lyrics are saved (the cache, the track folder or your own lyrics folders), and delete them along with the track. `🆕 v7.5.0` [`⚙️ Configure Lyrics Save Location ↗`](/settings/6-extras-settings/#lyrics-save-location)
 Lyrics files move along when you move or rename a track from the [Advanced dialog](/tips/#advanced-dialog). `🆕 v8.6.0`
 
-The `LYRICS_ANIMATIONS` [flag](/settings/6-extras-settings/#flags) turns each lyrics animation on or off, separately for the simple line, normal and expanded views, or all at once with a preset. `🆕 v8.2.0`
+Change the effects, text and colors of the lyrics from Style in the lyrics settings, separately for the simple line, normal and expanded views. `🆕 v8.2.0` `🔄 v9.0.0` [`⚙️ Configure Lyrics Style ↗`](/settings/6-extras-settings/#lyrics)
 
 #### Lyrics Picker {#lyrics-picker}
 
@@ -321,7 +322,7 @@ Videos can show subtitles, coming from a file next to the video, from inside the
 - Tap the current position to seek backwards and the total duration to seek forwards, by your [Seek Duration](/settings/3-playback-settings/#seek-duration). Holding either one keeps seeking.
 - Long press the previous button to jump to the start of the track (or its [start bookmark](#bookmarks)), long press the next button to speed up playback while holding it.
 - While seeking with the seekbar, swipe upwards to cancel the seek.
-- Seeking very close to the starting edge snaps to the very start (a glow at the start of the seekbar shows when you're close).
+- Seeking very close to the starting edge snaps to the very start (a glow at the start of the seekbar shows when you're close). Drag to the right to seek precisely again.
 - Swipe the lyrics left or right in fullscreen or in the widescreen player to skip tracks. `🆕 v8.2.0`
 - Hold a lyrics line for a second (right click on desktop) in fullscreen or in the widescreen player to copy it. `🆕 v8.4.0`
 - Tap a synced lyrics line to jump to it. Scrolling the lyrics pauses the auto scroll for a few seconds, and in fullscreen a Jump button brings you back.
@@ -338,7 +339,7 @@ The menu also has an Advanced section for the heavier stuff (copying, moving and
 ### Sleep Timer {#sleep-timer}
 
 Stop playback after a number of tracks or minutes.
-Find it in the side menu, or in the quick tiles at the top of settings (where it also shows what's left while it runs).
+Find it in the side menu, in the repeat button's menu in the player `🆕 v9.0.0`, or in the quick tiles at the top of settings (where it also shows what's left while it runs).
 
 Presets set it in one tap, press + to add your own, or long press one to remove it. `🆕 v7.8.0`
 

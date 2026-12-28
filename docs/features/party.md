@@ -5,7 +5,7 @@ description: "Listen to the same queue with other people, in sync"
 
 # Listening Party
 
-`🆕 v7.4.0`
+`🆕 v7.4.0` `🔄 v9.0.0`
 
 Start a room, share the code, and everyone hears the same track at the same moment. Works over the internet or on your local network.
 
@@ -26,36 +26,42 @@ While you are in a party, a people icon shows in the app bar and in the queue, p
 
 ### Starting a Party {#create}
 
-Pick a name, or leave it empty to use yours, then create.
-You get an 8 character code, an invite link and a QR code to share. The share button sends the link along with what you are listening to.
+Press "Create a party" and pick a name, or leave it empty to use yours, then create.
+You get an 8 character code, an invite link and a QR code to share. The code stays at the top of the room, with buttons beside it to copy the link, share it or show the QR code. The share button sends the link along with what you are listening to.
 
 Options while creating:
 
-- **Party password**
-- **Listen on this device**, turn it off to use the device as a remote control only
-- **Require approval to join**, you accept or reject each person
 - **Start with current queue**, the room opens with what you are playing (on by default)
 - **Public room**, anyone can find it while browsing. With **Share what's playing**, the public list also shows the current track
-- **Host on this device**, for people on the same network (no server or membership needed)
-  - With **Public room** on, devices on the same network find it in the public rooms list. `🆕 v8.4.0`
-- **Custom server**, the server URL and password of your own server, see [below](#self-hosting)
+- **Password & approval**, set a party password, or accept and reject each person yourself
+- Where the room is hosted:
+  - **Namida**, the default server
+  - **This device**, for people on the same network (no server or membership needed). With **Public room** on, devices on the same network find it in the rooms list. `🆕 v8.4.0`
+  - **Custom server**, the server URL and password of your own server, see [below](#self-hosting)
 
-Creating a room on the Namida server needs a `cutie` membership or higher (higher tiers allow bigger rooms and more open rooms at once), see [`📄 Membership ↗`](/membership/#tiers). If you reach the limit, your open parties are listed so you can close one.
+You can open one small room on the Namida server for free, by signing in to a Patreon account. It closes after a few hours and can't be public. `🆕 v9.0.0`
+A `cutie` membership or higher allows public and bigger rooms (higher tiers allow more members and more open rooms at once), see [`📄 Membership ↗`](/membership/#tiers). If you reach the limit, your open parties are listed so you can close one.
 Joining is always free, and hosting on your own device or your own server needs no membership at all.
 
 ### Joining {#join}
 
-Paste an invite link or type the code, with the password if the room has one.
-On Android, opening an invite link opens the app and joins the room directly.
+Paste an invite link or type the code, then press Join. If the room has a password, you get asked for it.
+On Android, opening an invite link opens the app and joins the room directly. If you are in another party, it asks before leaving it.
 
 ::: callout info
 A code alone only works for rooms on the Namida server. Rooms on a custom server need the invite link (since it carries the address). For a room on your local network, you can also type the host's IP address and then the code. The port is only needed when it isn't 62311 (the invite link shows it). Public local rooms also show in the list.
 :::
 
-- **Public rooms** are listed at the bottom, tap one to join. You can hide all rooms from a host you are not interested in.
-  - Public rooms on your network show first, with a wifi icon. `🆕 v8.4.0`
-- **Rejoin** lists the rooms you were in lately. Rejoining gets your seat back, without the password or approval (unless the host turned on approval, locked the room or changed the password while you were away).
-- **Your name** is how others see you in the room. It is the same name your device uses in [`🎉 Sync ↗`](/features/sync/#devices), changing one changes the other.
+**Rooms** lists what you can join, tap one to join it:
+
+- The rooms you were in lately show first. Joining one again gets your seat back, without the password or approval (unless the host turned on approval, locked the room or changed the password while you were away).
+- Then public rooms on your network, with a wifi icon. `🆕 v8.4.0`
+- Then public rooms on the server. You can hide all rooms from a host you are not interested in.
+
+Before joining or creating:
+
+- **Your name** is how others see you in the room, tap it to change it. It is the same name your device uses in [`🎉 Sync ↗`](/features/sync/#devices), changing one changes the other.
+- The speaker icon beside it is **Listen on this device**, turn it off to use the device as a [remote control](#remote) only.
 
 ### Roles {#roles}
 
@@ -73,16 +79,16 @@ A party hosted on your own device can't continue without it, so leaving closes i
 
 ### Managing the Room {#host}
 
-The host has a Host settings card in the Party tab:
+Press the settings icon at the top of the room to open Host settings (only the host has it):
 
 - Guest permissions
-- Require approval to join, requests show up in a Join requests card with accept and reject
+- Require approval to join, requests show at the top of the room with accept and reject. On other pages in the app, a message with an accept button shows instead.
 - Public room & Share what's playing
 - Lock party, no one new can join (members who were in the room when it got locked can still come back)
 - Set or remove the password
 - Banned members, with an unban button
 
-Press a member for more options (make admin / transfer host / kick / ban). A ban blocks both the device and its network.
+Swipe the members row to see more people or tap it to see everyone, then press a member for more options (make admin / transfer host / kick / ban). A ban blocks both the device and its network.
 
 ### The Queue {#queue}
 
@@ -110,18 +116,18 @@ Once you leave, your own queue comes back where you left it, paused. The party q
 
 ### Remote Control {#remote}
 
-Turn off "Listen on this device" and the device stops playing, but still shows the queue, the current track and the controls. Handy for controlling a party from your phone while a laptop plays. The switch is in the Party tab too, so you can change it anytime.
+Turn off "Listen on this device" and the device stops playing, but still shows the queue, the current track and the controls. Handy for controlling a party from your phone while a laptop plays. The same speaker icon is at the top of the room, so you can change it anytime.
 
 ### Chat & Reactions {#chat}
 
 Every room has a chat, people who join later can read the recent messages.
-Reactions float up with the sender's name, press the pencil icon beside them to pick your own emojis.
+Press the heart icon beside the message field to send a reaction, it floats up with your name for everyone. The pencil icon beside them lets you pick your own emojis.
 
 The host can turn chat and reactions off for guests, and anyone misbehaving can be kicked or banned.
 
 ### Played in This Party {#history}
 
-Every track the party played is listed, even after you leave. Press "Save as playlist" to keep it, local tracks go to a normal playlist, and YouTube items go to a YouTube playlist with the same name. The list is cleared when you join another party or restart the app.
+After you leave, the party page shows how many tracks the party played. Press Save to keep them, local tracks go to a normal playlist, and YouTube items go to a YouTube playlist with the same name. They are cleared when you join another party or restart the app.
 
 ### Privacy {#privacy}
 
@@ -137,7 +143,7 @@ Other people in the room see your name, the tracks you add and your chat message
 
 Rooms are unlisted unless you make them public. A public room shows its name, how many people are in it, and whether it needs a password or approval. It shows the current track only if you turn on "Share what's playing". Locked rooms are never listed.
 
-A party on your local network never goes through any server. Opening the party page still checks your membership and loads the public rooms from the Namida server.
+A party on your local network never goes through any server. Opening the party page still loads the public rooms from the Namida server.
 
 ### Self Hosting {#self-hosting}
 

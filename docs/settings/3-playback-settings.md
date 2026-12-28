@@ -111,6 +111,13 @@ Turned off while [Bit-perfect](/features/playback/#bit-perfect), [USB direct acc
 
 Fades audio in and out instead of an instant play or pause, with separate durations for each. Turned off while [Bit-perfect](/features/playback/#bit-perfect) is on.
 
+### Visual to Audio Delay {#visual-to-audio-delay}
+
+`🔄 v9.0.0`
+
+Delays the visuals that follow the audio (lyrics, subtitles, visualizer, effects, artwork animation and wave haptic) to make up for audio delay (like bluetooth headphones). The [lyrics editor](/features/lyrics-editor/#latency) takes it into account too.
+Each output device has its own delay (0 by default), and the slider changes it for the device shown in the tile. On desktop, pick your [output device](/features/playback/#output-device) first, otherwise the delay is for the system default, whichever device that is.
+
 ### Auto Play on Next/Previous {#auto-play-next-prev}
 
 Start playing directly when skipping to the next or previous track.
@@ -144,6 +151,13 @@ Control what happens on calls and notifications (pause / duck, which lowers the 
 `💻 Android+iOS only`
 
 Resume playback when a wired or wireless device is connected, if playback was paused by disconnecting it.
+
+### Queue {#queue}
+
+- Ask before replacing the queue, asks before playing something that would replace the current queue (replace it / keep it / add the new tracks to it). `🆕 v8.2.0` `🔄 v9.0.0`
+- Ask before adding duplicates, asks once when Play Next, Play After or Play Last includes tracks or videos already in the queue (Add all / Add all and remove old ones / Add only missing). The playing item stays in place. `🆕 v9.0.0`
+
+Both are off by default.
 
 ### Jump to First Track After Finishing Queue {#jump-to-first}
 

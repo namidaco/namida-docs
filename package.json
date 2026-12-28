@@ -1,9 +1,9 @@
 {
   "name": "namida-docs",
-  "version": "8.9.0",
+  "version": "9.0.0",
   "namida": {
-    "version": "8.9.0",
-    "commit": "6dfed7142a9fc303ac70938cf4ef34dbc092fa20",
+    "version": "9.0.0",
+    "commit": "1f3dd5eda60fe588bbf1a19b311dbaf67fe65a2f",
     "screenshotsCommit": "latest"
   },
   "private": true,

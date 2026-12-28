@@ -17,7 +17,7 @@ Press the flag icon beside it for the rest:
 
 Android only:
 
-- `ANDROID_AUTO_AND_WEAR`, shows the queue in Android Auto and Wear OS, on by default.
+- `ANDROID_AUTO_AND_WEAR`, shows the queue and your library in Android Auto and Wear OS, on by default.
 - `NOW_PLAYING_BROADCAST`, sends the current track to Tasker and other automation apps. [`🎉 Broadcasts ↗`](/features/automation/#broadcasts)
 
 Android, iOS, macOS and Linux:
@@ -43,6 +43,12 @@ Lyrics show only while lyrics are on in the player.
 ### Floating Action Button {#fab}
 
 Choose what the floating button does (search / play / shuffle / play next / play last), or hide it. It uses the tracks of the current page, filter included. Long press a play mode for [advanced options](/tips/#library-pages).
+
+### Show Last Played in Lists {#last-played-in-lists}
+
+`🆕 v7.4.0` `🔄 v9.0.0`
+
+The resume button and the highlight on the last played item in pages like albums, playlists and queues. On by default, turn it off to hide both and stop tracking where you left off.
 
 ### Default Library Tab {#default-library-tab}
 
@@ -98,6 +104,10 @@ Lyrics that contain any Japanese kana are read as Japanese, otherwise Chinese ch
 - Stretch lyrics duration, adapts the timing for sped up, slowed or nightcore versions.
 - Simple Lyrics Line, display the current lyrics line under the artwork. `🆕 v7.0.0`
   - Shows translations and romanizations under each line, and word synced lyrics light up word by word like in the lyrics view. `🆕 v7.5.0`
+- Style, how the lyrics look, separately for the simple line, normal and expanded views (with a live preview). `🆕 v8.2.0` `🔄 v9.0.0`
+  - Effects (Karaoke for the simple line), turn each one on or off, or pick a preset (None / Calm / Default / All).
+  - Text (font scale / font weight / line spacing / alignment / shadow / outline).
+  - Color, pick the active and non-active colors, or take them from the artwork.
 - Lyrics folders & Lyrics save location (inside it), see [below](#lyrics-folders). `🆕 v7.5.0`
 
 How lyrics are found: Namida looks for synced lyrics first, checking saved lyrics (the cache, files next to the track and your [lyrics folders](#lyrics-folders)), then the embedded lyrics tag, then plain `.txt` lyrics, then online databases, ending with a web search for plain lyrics.
@@ -181,7 +191,6 @@ Visual:
 - `BACKGROUND_IMAGES`, custom images for the [wallpaper](/features/effects/#wallpaper) and [player background](/features/effects/#player-background). `🆕 v7.8.0`
 - `FLOATING_ARTWORK_EFFECT` `💻 Android+iOS only` & `TILTING_CARDS_EFFECT` `💻 Windows+Linux+macOS only`, extra visual effects.
 - `SUBPAGE_HEADER_STYLE` & `ARTWORK_COLLAGE_STYLE`, the header style of album, artist, genre and playlist pages (set per page type), and the look of covers made from several tracks. `🆕 v8.2.0`
-- `LYRICS_ANIMATIONS`, choose the lyrics effects for the simple line, normal and expanded views, with presets from off to full. `🆕 v8.2.0`
 - `MEDIA_WAVE_HAPTIC` `💻 Android+iOS only`, haptics that follow the audio.
 
 Scrolling:
@@ -197,14 +206,10 @@ Desktop:
 
 Misc:
 
-- `VISUAL_TO_AUDIO_DELAY`, delays lyrics and subtitles to make up for audio delay (like bluetooth headphones). The [lyrics editor](/features/lyrics-editor/#latency) takes it into account too.
-- `RESUME_UI`, the resume button and the highlight on the last played item in pages like albums, playlists and queues. On by default, turn it off to hide both and stop tracking where you left off. `🆕 v7.4.0`
-- `GROUP_HISTORY_LISTENS`, shows repeated listens as one item in history pages (None / Successive / Daily). Also switchable from the group icon in the years row. `🆕 v8.8.0` [`🎉 History ↗`](/features/playlists-history/#history)
 - `RECENT_SEARCHES`, saves your searches and shows them in the search page.
 - `PREFERRED_SEARCH_TAB`, the tab search opens on.
 - `YT_STYLE_PLAYER_BUTTON_SWITCHER`, shows a button to switch between the local style and YouTube style player.
 - `KEEP_VIDEO_FRAME_ON_SWITCH`, when switching to an item whose video is already downloaded, keep the last video frame until the next one shows (instead of flashing the artwork in between). `🆕 v7.4.0`
-- `ASK_BEFORE_REPLACING_QUEUE`, asks before playing something that would replace the current queue (replace it / keep it / add the new tracks to it). `🆕 v8.2.0`
 - `ON_EXTERNAL_MEDIA_FILE_OPEN`, what opening a file from another app does: Play (Replace queue) by default, Play (Keep queue), Play Next, Play Last, Always ask or More. `🆕 v8.4.0` [`🎉 Open With & Share ↗`](/features/system-integration/#open-with)
 - `TIME_CAPSULE_YEARS`, travel back in time, or into the future.
 
