@@ -14,6 +14,8 @@ It controls things like auto coloring, blur, glow and parallax at once.
 
 It also holds the [effects and visualizer](/features/effects/) settings, High performance turns them off. `🆕 v7.8.0`
 
+[`📒 Slow App Guide ↗`](/guides/beginner/#slow-app)
+
 ### Remove Source from History {#remove-source-history}
 
 Remove all listens that came from a specific source (like an import) from your history. [`🎉 History Import feature ↗`](/features/playlists-history/#import)
@@ -46,6 +48,7 @@ Other folders go to [Namida Folder](/storage-paths/#namida-folder)`/Compressed` 
 
 Maximum size for server, image, audio and video caches. Oldest and least important items get cleaned first.
 Each limit is set from the wheel on its [Clear](#clear-caches) tile. `🆕 v8.2.0`
+The image limit only covers YouTube thumbnails and channel images (library artworks are never deleted automatically).
 
 | Cache | Android & iOS | Windows, Linux & macOS |
 | --- | --- | --- |
@@ -73,8 +76,10 @@ Clear server, image, audio or video cache. Each tile shows the current size, and
 When choosing audio or video items, you can also select everything of a priority at once `🆕 v7.4.0`, unfinished downloads, or files already in your local library.
 
 ::: callout warning
-Clearing the image cache leaves your library without images. Only use it to rebuild the image cache.
+Clearing track artworks or video thumbnails (not selected by default) leaves your library without images. Only clear them to rebuild the image cache.
 :::
+
+[`📒 Free Up Storage Guide ↗`](/guides/beginner/#free-storage)
 
 ### Flags {#flags}
 

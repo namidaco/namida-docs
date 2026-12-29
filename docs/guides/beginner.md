@@ -27,6 +27,32 @@ Two different tracks share the same filename, so they share the same artwork.
 
 No artwork in the files at all? Put a `cover.jpg` (or `folder.jpg`) in the album folder, tracks without embedded artwork use it.
 
+### Namida feels slow {#slow-app}
+
+1. Set Performance Mode to High performance. [`⚙️ Configure Performance Mode ↗`](/settings/8-advanced-settings/#performance-mode)
+2. Feels better? Turn the effects you miss back on one by one from the same dialog (to find the slow one).
+3. Still slow?
+   - Remove the Wallpaper (High performance keeps it). [`⚙️ Configure Wallpaper ↗`](/settings/4-customization-settings/#general)
+   - Show fewer items per row in media pages (from the grid icon).
+   - Keep Enable Artwork Cache on (artworks load faster). [`⚙️ Configure Artwork Cache ↗`](/settings/2-indexer-settings/#artwork-cache)
+
+::: callout info
+Switching back to Balanced or Good looking doesn't bring back the effects and visualizers (turn them on again yourself).
+:::
+
+### Free up storage {#free-storage}
+
+1. Open Settings -> Advanced (each Clear tile shows how much its cache uses). [`⚙️ Open Clear Caches ↗`](/settings/8-advanced-settings/#clear-caches)
+2. Press Clear Video Cache or Clear Audio Cache, then Choose (what's safest to delete comes first).
+3. Set a lower limit from the wheel on the same tile (it applies the next time you open Namida).
+4. Turn off "Keep cached versions" in the download file options (otherwise every download also keeps a copy in the cache). [`🎉 Downloads ↗`](/features/youtube/#downloads)
+5. Library artworks take a lot? Use Compress Images instead of clearing them. [`⚙️ Open Compress Images ↗`](/settings/8-advanced-settings/#compress-images)
+6. Still need space? Turn off Enable Artwork Cache, then press Clear (artworks will load slower). [`⚙️ Configure Artwork Cache ↗`](/settings/2-indexer-settings/#artwork-cache)
+
+::: callout warning
+Don't use "Clear storage" in the Android app settings (it deletes your history and playlists too). "Clear cache" there is safe.
+:::
+
 ### Stop after the current track {#stop-after-track}
 
 1. Open the current track's dialog (tap the player info text / tap the menu in a track tile / long press the video card).
