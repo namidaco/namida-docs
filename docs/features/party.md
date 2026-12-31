@@ -113,7 +113,7 @@ Tracks that still have no match show "Unavailable on this device". When the part
 
 Your player follows the room while you are in it:
 
-- With playback control, pausing pauses the party for everyone. Without it, only your device pauses and the party keeps playing.
+- With playback control, pausing pauses the party for everyone. To stop only your device, turn off ["Listen on this device"](#remote) instead. Without playback control, only your device pauses and the party keeps playing.
 - After you pause, your device stays paused even when someone else resumes the party. The same goes for other pauses, like unplugging your headphones. Press play to catch up. `🔄 v9.1.0`
 - Repeat follows the room, see [above](#queue), and speed and per track sound settings are ignored.
 - Crossfade follows the host's setting, so everyone moves to the next track together.
