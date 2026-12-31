@@ -22,6 +22,7 @@ Multi library support, your library can mix local files with content from your s
 A server is added as a library folder in the indexer. Enter the server address and credentials, pick a library or share (if the server supports it), and Namida indexes it like any other folder. Tracks appear next to your local ones in every tab. [`⚙️ Configure Folders ↗`](/settings/2-indexer-settings/#folders-to-scan)
 For Plex, enter the server address, press Sign in and approve it in the browser.
 Storage Access Framework folders are picked from the system file picker instead. Folders without a file path (like USB drives) become one too when added.
+Other apps are in the side menu (☰) of the file picker. Only apps that allow picking folders show up there. For the ones that don't (like Proton Drive), RSAF can be used instead.
 
 Server videos are indexed only with [Include Videos](/settings/2-indexer-settings/#include-videos) on, and a video named like a track in the same server folder plays as its video. `🆕 v8.6.5` [`🎉 Videos ↗`](/features/library-indexing/#videos)
 
@@ -49,7 +50,7 @@ Playlists from your servers can be auto imported on library refresh, see the [`�
 
 `🆕 v7.4.0`
 
-Keep server tracks on your device to play them offline. Open the menu of a track, an album, a playlist or a selection, and press "Cache". The original file is saved, even when the server streams a transcoded version (like Subsonic can).
+Keep server tracks on your device to play them offline. Open the menu of a track, an album, a playlist or a selection, and press "Cache". Tracks are always streamed and saved as the original file, even when the server is set to transcode them (like Subsonic can).
 
 - Server tracks that aren't cached yet show a small download icon on their artwork.
 - While caching, the artwork shows a progress ring, and an icon appears in the app bar. Press it for the list of tasks (pause / resume / retry / cancel).

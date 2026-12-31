@@ -32,9 +32,9 @@ Show the dislike count on videos, using data from [returnyoutubedislike.com](htt
 
 ### Mark Videos as Watched {#mark-videos-as-watched}
 
-`🔄 v9.0.0`
+`🔄 v9.0.0` `🔄 v9.1.0`
 
-Videos you play get marked as watched on your youtube account. On by default.
+Videos you play get marked as watched on your youtube account, with how much of them you watched. Videos you skip instantly aren't marked. On by default.
 
 ### Link Like Button with Favourites {#link-like-button}
 

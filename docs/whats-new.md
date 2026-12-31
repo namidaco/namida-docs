@@ -11,6 +11,26 @@ What each version added or changed, linked to where these docs explain it. Newes
 **Looking for every change?** This page only follows the docs. The full changelog of each version (fixes and improvements included) is on GitHub. [`📜 Stable Releases ↗`](https://github.com/namidaco/namida/releases) [`🧪 Beta Releases ↗`](https://github.com/namidaco/namida-snapshots/releases)
 :::
 
+## 🏷️ v9.1.0 {#v9-1-0}
+
+<!-- generated -->
+`🔄 6 updated sections`
+
+**🎉 Features**
+
+- [Listening Party](/features/party/): 🔄 [Roles](/features/party/#roles), [The Queue](/features/party/#queue), [Your Player](/features/party/#player), [Chat & Reactions](/features/party/#chat)
+
+**⚙️ Settings**
+
+- [Youtube](/settings/5-youtube-settings/): 🔄 [Mark Videos as Watched](/settings/5-youtube-settings/#mark-videos-as-watched)
+
+**📌 More**
+
+- [Tips & Tricks](/tips/): 🔄 [Info & Sorting](/tips/#info-sorting)
+<!-- /generated -->
+
+---
+
 ## 🏷️ v9.0.0 {#v9-0-0}
 
 <!-- generated -->

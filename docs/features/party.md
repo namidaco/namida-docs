@@ -57,6 +57,7 @@ A code alone only works for rooms on the Namida server. Rooms on a custom server
 - The rooms you were in lately show first. Joining one again gets your seat back, without the password or approval (unless the host turned on approval, locked the room or changed the password while you were away).
 - Then public rooms on your network, with a wifi icon. `🆕 v8.4.0`
 - Then public rooms on the server. You can hide all rooms from a host you are not interested in.
+- Public rooms from another app version show greyed out, everyone needs the same version to be in one room.
 
 Before joining or creating:
 
@@ -67,11 +68,14 @@ Before joining or creating:
 
 - **Host**, owns the queue, can do everything, and can hand the role to someone else
 - **Admin**, can control playback, edit the whole queue and chat, and can kick or ban guests
+- **Add to queue**, a guest who can always add tracks, even when other guests can't `🆕 v9.1.0`
 - **Guest**, can do whatever the host allows
 
 Only the host changes the room options, accepts join requests, makes admins and unbans people.
 
-The host picks what guests are allowed to do (control playback / add to queue / edit queue / chat). Each one is a separate switch, by default guests can add to the queue and chat. Guests can always remove or move the tracks they added themselves.
+The host picks what guests are allowed to do (control playback / add to queue / edit queue / chat). Each one is a separate switch, by default guests can add to the queue and chat (only chat in public rooms). What you pick is kept for the next rooms you create. Anyone who can add tracks can also remove or move their own.
+
+To let only some guests add tracks, turn off "Add to queue" in the guest permissions. Then tap a message from someone you trust (or their name in the members list) and press "Add to queue", press it again to undo. Admins can do this too. This helps when you share the link in a big group, where anyone can join.
 
 Leaving as the host gives two choices (leave / close the party for everyone).
 If the host leaves, an admin (or the member who has been there the longest) becomes the host immediately and the party continues. If the host loses connection, everyone sees that the host is offline, and the same happens after a minute.
@@ -82,17 +86,19 @@ A party hosted on your own device can't continue without it, so leaving closes i
 Press the settings icon at the top of the room to open Host settings (only the host has it):
 
 - Guest permissions
-- Require approval to join, requests show at the top of the room with accept and reject. On other pages in the app, a message with an accept button shows instead.
+- Require approval to join, requests show at the top of the room with accept and reject. When there are several, tap them to see all and answer them at once. On other pages in the app, a message with an accept button shows instead.
 - Public room & Share what's playing
 - Lock party, no one new can join (members who were in the room when it got locked can still come back)
 - Set or remove the password
 - Banned members, with an unban button
 
-Swipe the members row to see more people or tap it to see everyone, then press a member for more options (make admin / transfer host / kick / ban). A ban blocks both the device and its network.
+Swipe the members row to see more people or tap it to see everyone, then press a member for more options (make admin / add to queue / transfer host / kick / ban / remove their tracks). A ban blocks both the device and its network.
 
 ### The Queue {#queue}
 
 The room has one queue that everyone sees. Adding, removing and reordering works from the normal player queue, your action is sent to the host and comes back to everybody. When a guest plays a list, it gets added after the current track.
+
+The Queue tab of the room shows who added each track. Long press a track there to remove everything that person added, even after they left. It needs the permission to edit the queue. `🆕 v9.1.0`
 
 The room has its own repeat mode (starting with the host's), and anyone with playback control can change it for everyone.
 The modes work like in your normal player, except Stop on Last Track (which always goes back to the first track and pauses). `🆕 v7.5.0` [`🎉 Repeat Modes ↗`](/features/playback/#repeat-modes)
@@ -101,13 +107,14 @@ Local files are matched by title, artist, album and duration, so the same track 
 
 When someone doesn't have the file, Namida plays a YouTube version instead: the video linked to the track if it has one, or a video found by searching for it. Found ones are marked with an info icon (since they might not be the right one). [`🎉 YouTube feature ↗`](/features/youtube/)
 
-Tracks that still have no match show "Unavailable on this device". When the party reaches one, that device pauses and waits until the party moves on.
+Tracks that still have no match show "Unavailable on this device". When the party reaches one, that device pauses and waits until the party moves on (also waits when its version of a track is much shorter than the one in the room).
 
 ### Your Player {#player}
 
 Your player follows the room while you are in it:
 
-- Without playback control, pausing only pauses your device, the party keeps playing. Press play to catch up.
+- With playback control, pausing pauses the party for everyone. Without it, only your device pauses and the party keeps playing.
+- After you pause, your device stays paused even when someone else resumes the party. The same goes for other pauses, like unplugging your headphones. Press play to catch up. `🔄 v9.1.0`
 - Repeat follows the room, see [above](#queue), and speed and per track sound settings are ignored.
 - Crossfade follows the host's setting, so everyone moves to the next track together.
 - Notification, lockscreen and headset buttons follow your permissions too.
@@ -117,11 +124,17 @@ Once you leave, your own queue comes back where you left it, paused. The party q
 ### Remote Control {#remote}
 
 Turn off "Listen on this device" and the device stops playing, but still shows the queue, the current track and the controls. Handy for controlling a party from your phone while a laptop plays. The same speaker icon is at the top of the room, so you can change it anytime.
+If you pause on the laptop itself, press play on it too, the phone can't resume it.
 
 ### Chat & Reactions {#chat}
 
+`🔄 v9.1.0`
+
 Every room has a chat, people who join later can read the recent messages.
-Press the heart icon beside the message field to send a reaction, it floats up with your name for everyone. The pencil icon beside them lets you pick your own emojis.
+The chat also shows the songs that played and when each one started.
+Tap a message to see which part of the song it was sent at, with more options (copy, and the member options if you are the host or an admin). Long press it to copy it directly.
+
+Press the heart icon beside the message field to send a reaction, it floats up with your name for everyone. The pencil icon beside them lets you pick your own emojis and kaomojis (separate kaomojis with spaces).
 
 The host can turn chat and reactions off for guests, and anyone misbehaving can be kicked or banned.
 

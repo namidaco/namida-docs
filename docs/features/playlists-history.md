@@ -71,7 +71,7 @@ History can be imported from other services, and listens can be replaced, never 
 Open a track's listens dialog to see every single listen. Tap a listen to jump to that exact day in history, or use the button beside it to open Most Played for that time range.
 After jumping, arrows at the bottom move between that track's other listens. `🆕 v8.2.0`
 A timeline beside the arrows shows its listens per month, tap a month to jump to it. `🆕 v9.0.0`
-Press the calendar icon in the listens dialog to see them on a calendar (listens per day and per month), tap a day to jump to it in history.
+Press the view icon at the top of the listens dialog to switch between List and Calendar (listens per day and per month), tap a day to jump to it in history. Memory Map in the same menu opens the [map](#memory-map) on that track.
 
 Search the history with the search icon in the years row, only the listens of matching tracks are shown. `🆕 v8.2.0`
 Press the group icon at the end of the years row to show repeated listens as one item with their count, either listens of the same track in a row (Successive) or all its listens in a day (Daily). `🆕 v8.8.0`
@@ -91,7 +91,7 @@ Find your top tracks based on your history record, with a custom time range to s
 `🆕 v7.0.0`
 
 Charts built from your history, and a yearly wrap up. See [`📄 Stats Page ↗`](/pages/other/#stats) and [`📄 Your Year Page ↗`](/pages/other/#your-year).
-Tap the top part of any album, artist, playlist or folder dialog for Tracks Info, with listen stats, listens over time, a listening clock and more charts for just those tracks. `🆕 v9.0.0`
+Tap the top part of any album, artist, playlist or folder dialog for Tracks Info, with listen stats, listens over time, a listening clock and more charts for just those tracks. Tap Total Listens there to see all their listens. `🆕 v9.0.0`
 
 Top tracks and discoveries have a menu (play / shuffle / save as a playlist). `🆕 v8.2.0` [`📄 Stats Charts ↗`](/pages/other/#charts)
 
@@ -105,6 +105,7 @@ Meet the tracks you listened to around this time, but N years ago.
 
 Your whole history on one map, navigate your memories.
 Open it with the map icon in the years row of history, or beside Lost Memories on the Home page. YouTube history has its own map.
+The map icon in [Tracks Info](#stats) opens a map of only those tracks.
 
 The buttons at the top right switch between 3 views:
 

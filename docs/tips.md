@@ -184,6 +184,7 @@ For many videos (a selection or a playlist's menu): Play All (also in reverse or
   - Press the eye icon at the top to show empty fields too, or the play icon to preview the track without touching the queue.
 - In a track or video info dialog, or at the top of an album, artist or playlist page, tap the artwork to open it in fullscreen, then long press it to save it to storage (or press share at the top `🆕 v8.5.0`). Double tap to zoom into a spot, or use the mouse wheel on desktop. You can zoom in until single pixels show, and they stay sharp.
 - Covers made from several tracks (like in a playlist page) open in a swipeable viewer when you tap one of their images, use the arrow keys on desktop. The viewer can save the whole collage too. `🆕 v8.2.0`
+- In an album page, tap a long title or disc name to read all of it. Titles in other pages (artist, playlist, etc) work too. `🆕 v9.1.0`
 - Sort by more than one property (like artist, then year, then title). Press Advanced in any sort menu to pick and reorder them.
   - Available for tracks, and now albums, artists, genres and playlists too. `🆕 v7.8.0`
   - Press the arrow beside a sorter to reverse only that one. `🆕 v8.2.0`

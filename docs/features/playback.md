@@ -364,7 +364,7 @@ Mark spots in a track or video to come back to them.
 
 Local tracks and videos with embedded chapters show them.
 
-- Gaps on the seekbar mark them, tap near one to jump there.
+- Highlighted bars on the waveform mark where they start, tap near one to jump there.
 - The current chapter shows beside the audio/video info in the player, tap it for the full list. Track info and the track menu list them too.
 - Skip between them with the notification buttons, `Shift` + `←` / `→`, or the next/previous buttons with [Next/Previous jump between chapters](/settings/3-playback-settings/#skip-buttons-chapters).
 - YouTube downloads keep their chapters.
