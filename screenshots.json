@@ -31,7 +31,7 @@
   },
   "pages": {
     "/pages/library/": {
-      "home": ["home", "home_configure", "home_mix_dialog", "home_mix_now_ago", "recently_added"],
+      "home": ["home", "home_configure", "home_mix_dialog", "home_mix_now_ago", "home_mix_memories", "home_forgotten_albums", "recently_added"],
       "tracks": ["tracks", "tracks_sort_menu", "tracks_sort"],
       "albums": ["albums", "album_page", "albums_type_menu"],
       "artists": ["artists", "artist_page", "artists_type_menu"],
@@ -39,7 +39,7 @@
       "artists-map": ["artists_map"],
       "genres": ["genres", "genre_page"],
       "languages": ["languages", "language_page"],
-      "playlists": ["playlists", "playlist_page", "playlist_tags"],
+      "playlists": ["playlists", "playlists_compact", "playlist_page", "playlist_tags"],
       "folders": ["folders", "folders_sort"],
       "queues": ["queues", "queue_page", "queue_dialog"],
       "current-queue": ["current_queue"],
@@ -50,7 +50,7 @@
       "search": ["search", "search_results_menu", "search_albums_all", "search_artists_all"]
     },
     "/pages/youtube/": {
-      "sections": ["yt_home_local", "yt_notifications_flags"],
+      "sections": ["yt_home_local", "yt_notifications"],
       "home": ["yt_home_feed"],
       "playlists": ["yt_playlists", "yt_playlists_account", "yt_local_playlist", "yt_liked", "yt_most_played", "yt_hosted_playlist"],
       "channels": ["yt_channels", "yt_channel_page", "yt_user_channels", "yt_channels_local", "yt_channels_groups_menu", "yt_channel_groups"],
@@ -58,9 +58,9 @@
       "downloads": ["yt_downloads"]
     },
     "/pages/other/": {
-      "stats": ["stats", "yt_stats"],
-      "charts": ["stats_year"],
-      "your-year": ["your_year"],
+      "stats": ["stats", "yt_stats", "library_info"],
+      "charts": ["stats_year", "stats_scrolled"],
+      "your-year": ["your_year", "your_year_months", "your_year_summary"],
       "sync-manager": ["sync_manager"],
       "about": ["about", "about_report_issue"]
     },
@@ -82,17 +82,18 @@
       "lyrics-picker": ["lyrics_picker", "lyrics_offset"],
       "widescreen-player": ["wide_player"],
       "track-menu": ["track_menu", "player_menu", "go_to_artist", "stats_card", "rating_simple", "track_set_as"],
-      "sleep-timer": ["sleep_timer", "sleep_timer_preset"],
+      "sleep-timer": ["sleep_timer", "player_repeat_menu", "sleep_timer_preset"],
       "bookmarks": ["bookmarks"]
     },
     "/features/playlists-history/": {
       "playlists": ["playlists", "playlist_menu", "playlists_add_menu", "create_playlist", "rename_playlist", "playlists_configure", "playlists_merge", "duplicates_dialog"],
       "playlist-tags": ["playlist_tags", "playlists_grouped", "playlist_tags_moods"],
       "smart-playlists": ["smart_playlists", "smart_playlist_moods"],
-      "history": ["history", "history_jump_to_day", "history_grouped"],
+      "history": ["history", "history_timeline", "history_jump_to_day", "history_grouped"],
       "most-played": ["most_played", "most_played_range_menu"],
-      "stats": ["stats", "your_year"],
+      "stats": ["stats", "your_year", "stats_card", "tracks_info_charts"],
       "lost-memories": ["home_scrolled"],
+      "memory-map": ["memory_map", "memory_map_month", "memory_map_groups", "memory_map_group", "memory_map_weeks", "memory_map_view_menu"],
       "generation": ["add_tracks"]
     },
     "/features/smart-playlists/": {
